@@ -24,7 +24,8 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 Vai do acúmulo de lixo eletrônico em um armário na garagem de casa até a acidentes como o do césio 137 que se deve ao descarte impróprio de uma velha maquina de radioterapia.
 
  //e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
-Uma das soluções 
+
+O aplicativo irá trazer informações sobre descarte destes materiais. 
 
 ```
 
@@ -32,11 +33,15 @@ Uma das soluções
 
 ### Cliente  
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._   
+ 1. **Nome**: _Nome do tipo da Parte Interessada_  Roberto Manganês 
 
- 2. **Nome**:  
+   - **Descrição**: _Breve descrição da parte interessada_  Senhor de meia idade, casado que é incentivado pela sua esposa a adotar mais praticas sustentáveis.
+
+   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc.
+
+   As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. _   
+
+ 2. **Nome**: Ferro velho do Carlinhos 
    - **Descrição**:  
    - **Responsabilidades**: 
 
