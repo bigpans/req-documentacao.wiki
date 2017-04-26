@@ -5,8 +5,12 @@ _O propósito  documento é coletar, analisar e definir as necessidades de alto-
 A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
+
+
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
+<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto.
+      As preocupações com sutentabilidade e descarte adequeado de materiais contaminantes motivam as pessoas a buscarem informações sobre estes temas
+_</sub>  
 
 ```
  O problema de **DESCREVER O PROBLEMA**  
