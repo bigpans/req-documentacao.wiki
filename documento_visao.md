@@ -47,7 +47,7 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 
  3. **Nome**: RS Recicla
   - **Descrição**:empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
-  -**Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
+  - **Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
 
 ### Time de Desenvolvimento
 
@@ -60,13 +60,14 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
 ```
- Para **CONSUMIDOR FINAL**  
- Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**  
- O **NOME DO PRODUTO**  
+ Para **CONSUMIDOR FINAL** Pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
+ Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE** Necessidade: descartar lixo eletrônico
+Oportunidade: conhecer os locais apropriados para isso
+  O **NOME DO PRODUTO**  
  É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**  
- Ao contrário **CONCORRENTES NO MERCADO**  
- Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
+ Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?** Informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte. 
+ Ao contrário **CONCORRENTES NO MERCADO**  Do ecycle
+ Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
