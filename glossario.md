@@ -6,8 +6,8 @@
 ## 2. Definições
 <sub> _Este documento apresenta apenas um grupo de conceitos gerais._ </sub>  
 
-### Lixo eletrônico 
+### Lixo/Resíduo eletrônico 
 Equipamento eletrônico(impressora, monitor, teclado etc) defeituoso, fora de uso ou, ainda, qualquer resíduo gerado por ele.
 
-### Conceito 2  
-Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.
+### Ecycle  
+Site de informação sobre descarte de materiais eletrônicos, com notícias relacionadas ao assunto e loja virtual de equipamentos e produtos que não agridem o meio ambiente.
