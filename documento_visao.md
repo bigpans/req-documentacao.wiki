@@ -14,18 +14,18 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ```
  O problema de **DESCREVER O PROBLEMA**  
- A falta de informação sobre a maneira correta de descartar material eletrônico. 
-
- //Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
- Desde a pessoa que compra uma nova impressora à um dentista com um novo equipamento de raio-x , precisam saber como descartar corretamente um material que as vezes pode ser até contaminante. 
+ A falta de informação e orientação sobre o local correto para descartar material eletrônico
+ 
+//Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
+ Todas as pessoas são afetadas, pois o descarte incorreto do resíduo eletrônico pode prejudicar todo o meio ambiente onde estamos inseridos. 
 
  //e seu impacto é **QUAL É O IMPACTO DO PROBLEMA?**
 
-Vai do acúmulo de lixo eletrônico em um armário na garagem de casa até a acidentes como o do césio 137 que se deve ao descarte impróprio de uma velha maquina de radioterapia.
+O acúmulo de lixo eletrônico em lugar indevido pode contaminar o meio ambiente (solo e água) e prejudicar o ecossistema ao seu redor.
 
  //e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
 
-O aplicativo irá trazer informações sobre descarte destes materiais. 
+O aplicativo informará locais corretos para o descarte do lixo eletrônico, evitando rejeitar os materiais indevidamente. 
 
 ```
 
@@ -44,6 +44,10 @@ O aplicativo irá trazer informações sobre descarte destes materiais.
  2. **Nome**: Ferro velho do Carlinhos 
    - **Descrição**:  
    - **Responsabilidades**: 
+
+**Nome**: RS Recicla
+- **Descrição**:empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
+-**Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
 
 ### Time de Desenvolvimento
 
