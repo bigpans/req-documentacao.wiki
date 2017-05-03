@@ -45,9 +45,9 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
    - **Descrição**:  
    - **Responsabilidades**: 
 
-**Nome**: RS Recicla
-- **Descrição**:empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
--**Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
+ 3. **Nome**: RS Recicla
+  - **Descrição**:empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
+  -**Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
 
 ### Time de Desenvolvimento
 
