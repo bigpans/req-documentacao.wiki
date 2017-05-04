@@ -1,13 +1,16 @@
 # Requisitos Não Funcionais
 
 ## Usabilidade  
-<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ 
+<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
+<sub> 
 Um novo usuário deverá conseguir pesquisar locais de descarte de lixo eletrônico após no máximo 10 minutos de instrução.
 Um novo usuário deverá conseguir cadastrar novos locais de descarte de lixo eletrônico após após no máximo 20 minutos de instrução.
+O sistema será web e seu design deverá ser responsivo, podendo ser acessado por computadores, _smartphones _ou _tablets_.
 </sub>  
 
 ## Confiabilidade
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ 
+<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
+<sub> 
 Não  mais do  que 1 cadastro de locais de descarte de lixo eletrônico em cada 100 podem ser perdidos devido a falhas de software.</sub>  
 
 ## Performance  
