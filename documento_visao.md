@@ -11,22 +11,20 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 <sub>_As preocupações com sutentabilidade e descarte adequeado de materiais contaminantes motivam as pessoas a buscarem informações sobre o descarte de lixo eletrônico._</sub> 
  
 
-```
 **DESCRIÇÃO DO PROBLEMA**  
  A falta de informação e orientação sobre o local correto para descartar material eletrônico
  
-//**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
+**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
  Todas as pessoas são afetadas, pois o descarte incorreto do resíduo eletrônico pode prejudicar todo o meio ambiente onde estamos inseridos. 
 
- //**QUAL É O IMPACTO DO PROBLEMA?**
+ **QUAL É O IMPACTO DO PROBLEMA?**
 
 O acúmulo de lixo eletrônico em lugar indevido pode contaminar o meio ambiente (solo e água) e prejudicar o ecossistema ao seu redor.
 
- //**BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
+ **BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
 
 O aplicativo informará locais corretos para o descarte do lixo eletrônico, evitando rejeitar os materiais indevidamente. 
 
-```
 
 ## 3. Definição das Partes Interessadas  
 
@@ -43,8 +41,8 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
    - **Responsabilidades**: 
 
  3. **Nome**: RS Recicla
-  - **Descrição**:empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
-  - **Responsabilidades**:recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
+  - **Descrição**: Empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
+  - **Responsabilidades**: Recolher e reciclar o lixo eletrônico, de acordo com as leis que regulamentam esta atividade no Brasil.
 
 ### Time de Desenvolvimento
 
