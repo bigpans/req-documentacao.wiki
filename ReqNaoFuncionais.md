@@ -1,16 +1,22 @@
 # Requisitos Não Funcionais
 
 ## Usabilidade  
-<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
+<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ 
+Um novo usuário deverá conseguir pesquisar locais de descarte de lixo eletrônico após no máximo 10 minutos de instrução.
+Um novo usuário deverá conseguir cadastrar novos locais de descarte de lixo eletrônico após após no máximo 20 minutos de instrução.
+</sub>  
 
 ## Confiabilidade
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
+<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ 
+Não  mais do  que 1 cadastro de locais de descarte de lixo eletrônico em cada 100 podem ser perdidos devido a falhas de software.</sub>  
 
 ## Performance  
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
 ## Suportabilidade
-<sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ </sub>  
+<sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ 
+
+</sub>  
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
