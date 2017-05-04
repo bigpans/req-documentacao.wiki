@@ -34,11 +34,11 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 
    - **Descrição**: Senhor de meia idade, casado que é incentivado pela sua esposa a adotar mais praticas sustentáveis.
 
-   - **Responsabilidades**: As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. _   
+   - **Responsabilidades**: As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. 
 
- 2. **Nome**: Ferro velho do Carlinhos 
-   - **Descrição**:  
-   - **Responsabilidades**: 
+ 2. **Nome**: Débora Senagnam
+   - **Descrição**: Fotógrafa profissional, interessada em sustentabilidade devido ao seu gosto por sites de notícias.
+   - **Responsabilidades**: Débora sabe que é necessário descartar o lixo eletrônico de forma adequada, e quer realizar isso da melhor maneira possível.
 
  3. **Nome**: RS Recicla
   - **Descrição**: Empresa, cujo objetivo, é recolher e reciclar materiais eletrônicos descartados.
