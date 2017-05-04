@@ -8,22 +8,21 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub> 
 <sub>_As preocupações com sutentabilidade e descarte adequeado de materiais contaminantes motivam as pessoas a buscarem informações sobre o descarte de lixo eletrônico._</sub> 
  
 
 ```
- O problema de **DESCREVER O PROBLEMA**  
+**DESCRIÇÃO DO PROBLEMA**  
  A falta de informação e orientação sobre o local correto para descartar material eletrônico
  
-//Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
+//**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
  Todas as pessoas são afetadas, pois o descarte incorreto do resíduo eletrônico pode prejudicar todo o meio ambiente onde estamos inseridos. 
 
- //e seu impacto é **QUAL É O IMPACTO DO PROBLEMA?**
+ //**QUAL É O IMPACTO DO PROBLEMA?**
 
 O acúmulo de lixo eletrônico em lugar indevido pode contaminar o meio ambiente (solo e água) e prejudicar o ecossistema ao seu redor.
 
- //e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
+ //**BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
 
 O aplicativo informará locais corretos para o descarte do lixo eletrônico, evitando rejeitar os materiais indevidamente. 
 
@@ -33,13 +32,11 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 
 ### Cliente  
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  Roberto Manganês 
+ 1. **Nome**: Roberto Manganês 
 
-   - **Descrição**: _Breve descrição da parte interessada_  Senhor de meia idade, casado que é incentivado pela sua esposa a adotar mais praticas sustentáveis.
+   - **Descrição**: Senhor de meia idade, casado que é incentivado pela sua esposa a adotar mais praticas sustentáveis.
 
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc.
-
-   As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. _   
+   - **Responsabilidades**: As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. _   
 
  2. **Nome**: Ferro velho do Carlinhos 
    - **Descrição**:  
@@ -60,14 +57,14 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
 ```
- Para **CONSUMIDOR FINAL** Pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
- Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE** Necessidade: descartar lixo eletrônico
+ Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
+Necessidade: descartar lixo eletrônico
 Oportunidade: conhecer os locais apropriados para isso
   O **NOME DO PRODUTO**  
  É UM **CATEGORIA DO PRODUTO**  
  Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?** Informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte. 
- Ao contrário **CONCORRENTES NO MERCADO**  Do ecycle
- Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
+**CONCORRENTES NO MERCADO**  Do ecycle
+**DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
