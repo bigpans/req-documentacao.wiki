@@ -1,17 +1,16 @@
 # Requisitos Não Funcionais
 
 ## Usabilidade  
-<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
-<sub> 
-Um novo usuário deverá conseguir pesquisar locais de descarte de lixo eletrônico após no máximo 10 minutos de instrução.
-Um novo usuário deverá conseguir cadastrar novos locais de descarte de lixo eletrônico após após no máximo 20 minutos de instrução.
-O sistema será web e seu design deverá ser responsivo, podendo ser acessado por computadores, _smartphones _ou _tablets_.
-</sub>  
+* Um novo usuário deverá conseguir utilizar o sistema sozinho após no máximo uma hora de instrução. 
+* O sistema será web e seu design deverá ser responsivo, podendo ser acessado por computadores, _smartphones _ou _tablets_.
+* O padrão visual do sistema deverá corresponder ao template disponível em “https://blackrockdigital.github.io/startbootstrap-sb-admin-2/”, os menus de navegação do sistema deverão ficar localizados na lateral esquerda da tela.
+* O sistema deverá mostrar mensagens de erro, de alerta ou de sucesso para o usuário sempre que o mesmo executar alguma operação no sistema.
 
 ## Confiabilidade
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
-<sub> 
-Não  mais do  que 1 cadastro de locais de descarte de lixo eletrônico em cada 100 podem ser perdidos devido a falhas de software.</sub>  
+* O sistema deverá estar disponível 24 horas por dia e 7 dias por semana, salvo durante a janela de atualização e manutenção do sistema que será às quartas-feiras às 09 horas da manhã, este processo não poderá  ultrapassar duas horas.
+* Deverá ser realizado via alguma ferramenta ou script cópias de segurança do banco de dados da aplicação (dump), as cópias deverão ser realizadas diariamente à meia-noite.
+* Em caso de falha no banco de dados, o mesmo deverá ser restaurado em no máximo 60 horas.
+* Não mais do que 1 cadastro em cada 100 podem ser perdidos devido a falhas de software.
 
 ## Performance  
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
