@@ -8,8 +8,9 @@
 
 ## Confiabilidade
 * O sistema deverá estar disponível 24 horas por dia e 7 dias por semana, salvo durante a janela de atualização e manutenção do sistema que será às quartas-feiras às 09 horas da manhã, este processo não poderá  ultrapassar duas horas.
-* Deverá ser realizado via alguma ferramenta ou script cópias de segurança do banco de dados da aplicação (dump), as cópias deverão ser realizadas diariamente à meia-noite.
+* Deverá ser realizado através de alguma ferramenta ou algum script próprio cópias de segurança do banco de dados da aplicação (dump), as cópias deverão ser realizadas diariamente à meia-noite.
 * Em caso de falha no banco de dados, o mesmo deverá ser restaurado em no máximo 60 horas.
+* Após detecção de falhas ou erros na aplicação, os mesmos deverão ser corrigidos em no máximo 24 horas. 
 * Não mais do que 1 cadastro em cada 100 podem ser perdidos devido a falhas de software.
 
 ## Performance  
