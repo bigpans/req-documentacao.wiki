@@ -2,7 +2,7 @@
 
 ## Usabilidade  
 * Um novo usuário deverá conseguir utilizar o sistema sozinho após no máximo uma hora de instrução. 
-* O sistema será web e seu design deverá ser responsivo, podendo ser acessado por computadores, _smartphones _ou _tablets_.
+* O sistema será web e seu design deverá ser responsivo, podendo ser acessado por computadores, _smartphones_ ou _tablets_.
 * O padrão visual do sistema deverá corresponder ao template disponível em “https://blackrockdigital.github.io/startbootstrap-sb-admin-2/”, os menus de navegação do sistema deverão ficar localizados na lateral esquerda da tela.
 * O sistema deverá mostrar mensagens de erro, de alerta ou de sucesso para o usuário sempre que o mesmo executar alguma operação no sistema.
 
