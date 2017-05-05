@@ -17,9 +17,11 @@
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
 ## Suportabilidade
-<sub> _Defina aqui a suportabilidade e manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade. Inclua também os requisitos referentes a instalação, nível de suporte e manutenção._ 
+* O sistema deverá ter uma cobertura de 98% da regra de negócio em testes unitários.
+* Os testes unitários deverão ser implementados utilizando o framework JUnit (http://junit.org/junit4/).
+* Após a construção (build) do sistema um arquivo “.jar” deverá ser gerado. O arquivo “.jar” gerado deverá ser instalado em um container “Docker” (https://www.docker.com/) que deverá estar instalado em um servidor Linux.
+* O sistema deverá ser testado no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
 
-</sub>  
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
