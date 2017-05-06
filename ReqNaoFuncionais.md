@@ -24,7 +24,9 @@
 * O sistema deverá funcionar no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
 
 ## Interfaces com Usuário
-<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
+* A interface do usuário deve estar completamente de acordo com o protótipo aprovado pelo dono do produto, para qualquer alteração nos padrões da interface os protótipos deverão ser previamente atualizados e uma nova aprovação será necessária.  
+* As cores de fundo padrões dos menus de navegação e do cabeçalho do sistema deverão seguir os padrões de cores da empresa responsável pelo mesmo.
+* Para os formulários e tabelas contidos no sistema a cor de fundo deverá ser  #e7e3e3 (Whisper).
 
 ## Padrão de Navegação e Leiaute
 <sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
