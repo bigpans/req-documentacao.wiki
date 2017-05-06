@@ -14,14 +14,14 @@
 * Não mais do que 1 cadastro em cada 100 podem ser perdidos devido a falhas de software.
 
 ## Performance  
-<sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
+* O sistema deverá trazer o resultado de pesquisas solicitadas em no máximo 10 segundos com 200 usuários simultâneos conectados.
+* O sistema deverá suportar no mínimo 800 transações por segundo.
 
 ## Suportabilidade
 * O sistema deverá ter uma cobertura de 98% da regra de negócio em testes unitários.
 * Os testes unitários deverão ser implementados utilizando o framework JUnit (http://junit.org/junit4/).
 * Após a construção (build) do sistema um arquivo “.jar” deverá ser gerado. O arquivo “.jar” gerado deverá ser instalado em um container “Docker” (https://www.docker.com/) que deverá estar instalado em um servidor Linux.
-* O sistema deverá ser testado no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
-
+* O sistema deverá funcionar no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
 
 ## Interfaces com Usuário
 <sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
@@ -36,10 +36,13 @@
 <sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
 
 ## Interfaces de Hardware
-<sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
+*  O hardware será composto por um servidor e diversos dispositivos clientes. Qualquer equipamento que possua um dos browsers suportados pela aplicação instalados e com acesso à internet poderá ser um cliente.
+* O servidor onde será instalado o sistema deverá ter no mínimo 8 GB de memória RAM e 500 GB de espaço em disco.
+* O processador do servidor deverá ter uma configuração mínima de 4 núcleos com 2.20 GHz de clock por núcleo.
 
 ## Interfaces de Comunicação
-<sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
+* O servidor estará ligado a uma rede local TCP/IP com um IP fixo e deverá haver um endereço IP fixo externo válido que esteja apontando para o IP fixo local do servidor. 
+* Os clientes acessarão o sistema através do protocolo HTTP na porta 80 por qualquer cliente conectado na rede local do servidor ou na internet simplesmente digitando o endereço de IP externo do servidor na barra de endereços em um dos browsers compatíveis.
 
 ## Licenciamento
 <sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
