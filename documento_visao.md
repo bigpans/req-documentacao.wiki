@@ -60,9 +60,9 @@ Necessidade: descartar lixo eletrônico
 Oportunidade: conhecer os locais apropriados para isso
   O **NOME DO PRODUTO**  
  É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?** Informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte. 
-**CONCORRENTES NO MERCADO**  Do ecycle
-**DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
+ Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?** Este produto é melhor porque informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte. 
+**CONCORRENTES NO MERCADO**  Um concorrente é o site http://www.ecycle.com.br/
+**DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto se diferencia dos demais porque não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
