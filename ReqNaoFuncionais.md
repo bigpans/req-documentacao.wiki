@@ -62,4 +62,7 @@
 <sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
 
 ## Documentação do sistema
-<sub> _Defina aqui os requisitos para a documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades, etc. Defina o que é esperado de documentação e quem será responsável por cria-la._ </sub>  
+* A documentação deverá estar disponível dentro do próprio sistema em um menu de ajuda.
+* A documentação deverá explicar como executar passo a passo cada uma das funcionalidades do sistema.
+* Todo o time de desenvolvimento deverá ser responsável por manter a documentação atualizada sempre que uma funcionalidade for implementada, modificada ou atualizada.
+
