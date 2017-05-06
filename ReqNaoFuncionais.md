@@ -60,6 +60,10 @@
 
 ## Padrões
 <sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
+* A metodologia de desenvolvimento será o _Scrum_. 
+* A linguagem de programação do back-end da aplicação será o Java utilizando o framework _Spring-Boot_ (https://projects.spring.io/spring-boot/).
+* Para o controle de acesso de usuários e o gerenciamento da segurança de páginas e funcionalidades restritas será utilizado o framework _Spring-Security_.
+
 
 ## Documentação do sistema
 * A documentação deverá estar disponível dentro do próprio sistema em um menu de ajuda.
