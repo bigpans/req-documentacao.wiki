@@ -29,7 +29,12 @@
 * Para os formulários e tabelas contidos no sistema a cor de fundo deverá ser  #e7e3e3 (Whisper).
 
 ## Padrão de Navegação e Leiaute
-<sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
+* No cabeçalho do sistema haverá menus relacionados a sessão do usuário e as configurações do mesmo.
+* Todas as demais telas e funcionalidades deverão ser acessadas através de um menu lateral a esquerda.
+* Cada página do sistema deverá ser acessada através do clique do mouse sobre o menu correspondente a ela.
+* Todas as tabelas deverão exibir um painel para filtrar os registros que estão sendo exibidos nela, neste painel  deverá haver um campo para selecionar quantos registros por vez deverão ser exibidos, cada linha da tabela corresponderá a um registro. 
+* Caso um usuário possua permissão de edição de registros na tabela que está sendo exibida, a primeira coluna deverá conter um botão de edição. Ao clicar neste botão os dados da linha da tabela deverão ser carregados em uma nova página em um formulário.
+* Todos os formulários de cadastro e/ou edição de registros deverão possuir um botão para submeter os dados inseridos e/ou modificados e um botão para voltar para a tabela correspondente ao formulário.
 
 ## Consistência das Interfaces com Usuário
 <sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
@@ -58,4 +63,3 @@ O sistema utilizará a api do Google Maps (https://developers.google.com/maps/do
 
 ## Documentação do sistema
 <sub> _Defina aqui os requisitos para a documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades, etc. Defina o que é esperado de documentação e quem será responsável por cria-la._ </sub>  
-
