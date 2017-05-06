@@ -45,7 +45,8 @@
 * Os clientes acessarão o sistema através do protocolo HTTP na porta 80 por qualquer cliente conectado na rede local do servidor ou na internet simplesmente digitando o endereço de IP externo do servidor na barra de endereços em um dos browsers compatíveis.
 
 ## Licenciamento
-<sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
+* O sistema será de código fechado, sendo vedada a sua distribuição, somente o time de desenvolvimento deverá ter acesso ao código fonte do sistema mediante prévio acordo de confidencialidade. 
+* Apesar de possuir código fechado, o sistema ficará disponível na web e será de livre utilização mediante cadastro, este cadastro poderá ser realizado pelo usuário na tela inicial da aplicação. 
 
 ## Legal
 <sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
