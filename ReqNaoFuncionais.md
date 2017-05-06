@@ -35,7 +35,7 @@
 <sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
 
 ## Interfaces com Sistemas Externos
-<sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
+O sistema utilizará a api do Google Maps (https://developers.google.com/maps/documentation/javascript/adding-a-google-map) para exibir os locais de descarte de lixos eletrônicos em um mapa para os usuários, os dados dos locais serão enviados para a API do  Google Maps no formato de objetos Javascript. Esta api possui limite máximo de quotas de consultas por período de tempo, conforme a utilização do sistema for crescendo será necessário atualizar o contrato de uso da API.
 
 ## Interfaces de Hardware
 *  O hardware será composto por um servidor e diversos dispositivos clientes. Qualquer equipamento que possua um dos browsers suportados pela aplicação instalados e com acesso à internet poderá ser um cliente.
