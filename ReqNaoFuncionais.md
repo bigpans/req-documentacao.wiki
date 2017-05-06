@@ -48,7 +48,7 @@ O sistema utilizará a api do Google Maps (https://developers.google.com/maps/do
 
 ## Licenciamento
 * O sistema será de código fechado, sendo vedada a sua distribuição, somente o time de desenvolvimento deverá ter acesso ao código fonte do sistema mediante prévio acordo de confidencialidade. 
-* Apesar de possuir código fechado, o sistema ficará disponível na web e será de livre utilização mediante cadastro, este cadastro poderá ser realizado pelo usuário na tela inicial da aplicação. 
+* Apesar de possuir código fechado, o sistema ficará disponível na web e será de livre utilização.
 
 ## Legal
 <sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
