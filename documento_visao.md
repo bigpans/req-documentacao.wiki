@@ -67,19 +67,21 @@ Oportunidade: conhecer os locais apropriados para isso
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Descrição da necessidade do usuário 1  
- - **Benefício**: Critico/Importante/Interessante  
+### 1. Cadastrar empresa  
+ - **Benefício**: Critico 
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 1.1  
-       - Atores Envolvidos:  
+    1. Descrição/Nome da Funcionalidade do sistema 1.1
+     Descrição: cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem./ Nome da funcionalidade: cadastrar empresa
+       - Atores Envolvidos: empresas 
     2. Descrição/Nome da Funcionalidade do sistema 1.2  
        - Atores Envolvidos:  
 
-### 2. Descrição da necessidade do usuário 2   
- - **Benefício**: Critico/Importante/Interessante  
+### 2. Pesquisa de locais/pontos de recolhimento do lixo eletrônico   
+ - **Benefício**: Critico  
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 2.1  
-       - Atores Envolvidos:  
+    1. Descrição/Nome da Funcionalidade do sistema 2.1
+     Descrição: escolher, na lista pré-definida de nomes de equipamentos, o produto a ser descartado, e o cep do local tomado como referência para busca. /Nome da funcionalidade: inserir informações para busca  
+       - Atores Envolvidos: clientes/usuários do software
     2. Descrição/Nome da Funcionalidade do sistema 2.2  
        - Atores Envolvidos:  
 
