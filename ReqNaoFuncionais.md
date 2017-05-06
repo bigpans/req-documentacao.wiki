@@ -18,7 +18,7 @@
 * O sistema deverá suportar no mínimo 800 transações por segundo.
 
 ## Suportabilidade
-* O sistema deverá ter uma cobertura de 98% da regra de negócio em testes unitários.
+* O sistema deverá ter uma cobertura de no mínimo 98% da regra de negócio em testes unitários.
 * Os testes unitários deverão ser implementados utilizando o framework JUnit (http://junit.org/junit4/).
 * Após a construção (build) do sistema um arquivo “.jar” deverá ser gerado. O arquivo “.jar” gerado deverá ser instalado em um container “Docker” (https://www.docker.com/) que deverá estar instalado em um servidor Linux.
 * O sistema deverá funcionar no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
