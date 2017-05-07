@@ -83,7 +83,9 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
   O sistema será desenvolvido para ser acessado através de um navegador web, qualquer dispositivo com acesso a internet e que rode um dos navegadores suportados pelo sistema deverá conseguir utilizá-lo. 
-  No desenvolvimento do sistema serão utilizadas tecnologias como as linguagens de programação Java e Javascript, o banco de dados PostgreSQL, os frameworks Hibernate, Spring Boot e Spring Data JPA.
+***
+ No desenvolvimento do sistema serão utilizadas tecnologias como as linguagens de programação Java e Javascript, o banco de dados PostgreSQL, os frameworks Hibernate, Spring Boot e Spring Data JPA.
+***
   Para disponibilizar o sistema via navegador web, será utilizado um servidor rodando uma distribuição do sistema operacional Linux e o container de aplicações Docker. Para o sistema ser acessado via internet, deverá haver um endereço IP externo válido na internet que aponte para o endereço IP do servidor em sua rede local. 
 
 ## 7. Restrições  
