@@ -19,7 +19,7 @@
 
    - **Descrição**: Senhor de meia idade, casado que é incentivado pela sua esposa a adotar mais praticas sustentáveis.
 
-   - **Responsabilidades**: As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrôes cadastrados na aplicação e nos locais orientados pelo mesmo. 
+   - **Responsabilidades**: As responsabilidades de Roberto se definem por adotar o costume de descartar o material de acordo com os padrões cadastrados na aplicação e nos locais orientados pelo mesmo. 
 
  2. **Nome**: Débora Senagnam
    - **Descrição**: Fotógrafa profissional, interessada em sustentabilidade devido ao seu gosto por sites de notícias.
