@@ -1,29 +1,14 @@
 # Documento de Visão  
   
 ## 1. Objetivo  
-_O propósito  documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+_O sistema será focado no auxilio, orientação e conscientização do usuário quanto aos problemas que podem ser ocasionados pelo descarte impróprio de materias eletrônicos. focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
+ O objetivo da aplicação é fazer com que as pessoas descartem os lixos eletrônicos que possuem em suas casas da melhor forma possível visando o seu proprio bem e o bem comum.
 
-
-
-## 2. Descrição do Problema  
+## 2. Descrição do Problema
 <sub>_As preocupações com sutentabilidade e descarte adequeado de materiais contaminantes motivam as pessoas a buscarem informações sobre o descarte de lixo eletrônico._</sub> 
- 
 
-**DESCRIÇÃO DO PROBLEMA**  
- A falta de informação e orientação sobre o local correto para descartar material eletrônico
- 
-**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
- Todas as pessoas são afetadas, pois o descarte incorreto do resíduo eletrônico pode prejudicar todo o meio ambiente onde estamos inseridos. 
-
- **QUAL É O IMPACTO DO PROBLEMA?**
-
-O acúmulo de lixo eletrônico em lugar indevido pode contaminar o meio ambiente (solo e água) e prejudicar o ecossistema ao seu redor.
-
- **BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
-
-O aplicativo informará locais corretos para o descarte do lixo eletrônico, evitando rejeitar os materiais indevidamente. 
+ A falta de informação e orientação sobre a maneira de descarte correta de material eletrônico afeta à todas as pessoas, já que o descarte incorreto do resíduo eletrônico pode causar danos ao meio ambiente . O acúmulo de lixo eletrônico em lugar indevido pode contaminar o meio ambiente (solo e água) e prejudicar o ecossistema ao seu redor direta ou indiretamente.
+ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evitando que os materiais se acumulem em locais impróprios ou inseguros para a saúde comum. 
 
 
 ## 3. Definição das Partes Interessadas  
@@ -52,10 +37,14 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 
  2. **Nome**: _Nícolas de Souza Wojcichoski_  
    - **Descrição**: _Especificação de requisitos e desenvolvimento do projeto._  
-   - **Responsabilidades**: _Apresenta propostas de soluções técnicas para resolução do problema e monta o documento de requisitos não funcionais do projeto._   
+   - **Responsabilidades**: _Apresenta propostas de soluções técnicas para resolução do problema e fabrica o documento de requisitos não funcionais do projeto._   
 
-## 4. Descrição do Produto  
-<sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
+
+ 3. **Nome**: _Matheus da Costa Rodrigues_  
+   - **Descrição**: _Responsável pela documentação e desenvolvimento do projeto._  
+   - **Responsabilidades**: _Documentar o desenvolvimento e planejamento do projeto à fim de que seja o mais descritivo e breve possível._
+
+##  Descrição do Produto  
 
 ```
  Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
