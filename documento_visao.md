@@ -46,9 +46,9 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
 
 ### Time de Desenvolvimento
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
+ 1. **Nome**: _Newton Torres Winter_  
+   - **Descrição**: _Aluno participante da criação e desenvolvimento do projeto_  
+   - **Responsabilidades**: _Responsável pelo gerenciamento, análise e desenvolvimento do projeto_   
 
 
 ## 4. Descrição do Produto  
@@ -61,7 +61,7 @@ Oportunidade: conhecer os locais apropriados para isso
   O **https://reciclagemdomanganes.com**  
  É UM **CATEGORIA DO PRODUTO**  
  Que **é melhor que os demais porque informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte.**  
-**Um concorrente é o site http://www.ecycle.com.br**
+**Os concorrentes são sites que oferecem serviços de localização de pontos de coleta de resíduo eletrônico, como o http://www.ecycle.com.br**
 **Nosso produto se diferencia dos demais porque não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.**  
 ```
 
@@ -84,6 +84,14 @@ Oportunidade: conhecer os locais apropriados para isso
        - Atores Envolvidos: clientes/usuários do software
     2. Descrição/Nome da Funcionalidade do sistema 2.2  
        - Atores Envolvidos:  
+
+### 3. Excluir empresas
+ - **Benefício**: Importante
+ - **Funcionalidades**:
+    1. Descrição/Nome da Funcionalidade do sistema 3.1
+      Descrição: solicitar exclusão da empresa. /Nome da funcionalidade: excluir empresa
+       - Atores Envolvidos: empresas 
+
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
