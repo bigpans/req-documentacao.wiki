@@ -58,11 +58,11 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
  Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
 Necessidade: descartar lixo eletrônico
 Oportunidade: conhecer os locais apropriados para isso
-  O **NOME DO PRODUTO**  
+  O **https://reciclagemdomanganes.com**  
  É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?** Este produto é melhor porque informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte. 
-**CONCORRENTES NO MERCADO**  Um concorrente é o site http://www.ecycle.com.br/
-**DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  Nosso produto se diferencia dos demais porque não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.
+ Que **é melhor que os demais porque informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte.**  
+**Um concorrente é o site http://www.ecycle.com.br**
+**Nosso produto se diferencia dos demais porque não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.**  
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
