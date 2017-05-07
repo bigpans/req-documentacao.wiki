@@ -46,16 +46,12 @@
 
 ##  Descrição do Produto  
 
-```
- Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
-Necessidade: descartar lixo eletrônico
-Oportunidade: conhecer os locais apropriados para isso
-  O **https://reciclagemdomanganes.com**  
- É UM **CATEGORIA DO PRODUTO**  
- Que **é melhor que os demais porque informa a pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte.**  
+Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
+**Necessidade**: descartar lixo eletrônico
+**Oportunidade**: Conhecer os locais apropriados para isso
+  O **https://reciclagemdomanganes.com** É um **App** que **se diferencia dos demais porque informa à pessoa da localização dos pontos, sem pressioná-la, deixando à sua vontade, quando e onde fazer o descarte.**  
 **Os concorrentes são sites que oferecem serviços de localização de pontos de coleta de resíduo eletrônico, como o http://www.ecycle.com.br**
 **Nosso produto se diferencia dos demais porque não apresenta propagandas na página, nem oferece serviço para mandar e-mails com avisos sobre produtos para vender.**  
-```
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
