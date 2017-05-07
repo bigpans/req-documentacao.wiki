@@ -65,6 +65,10 @@
 ## Legal
 <sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
 
+* O sistema será de propriedade do IFRS - Campus Canoas.
+* O software ficará disponível para uso externo ao IFRS, onde será implementado, através da internet.
+
+
 ## Padrões
 <sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
 * A metodologia de desenvolvimento será o _Scrum_. 
