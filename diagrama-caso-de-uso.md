@@ -1,1 +1,1 @@
-![Diagrama de Caso de Uso](https://github.com/bigpans/req-documentacao/blob/master/arquivos/caso%20de%20uso/casodeuso.png;dir:TB;scale:100;/usecase/[Actor0]-(UseCase0),(UseCase0)<(UseCase1),[Actor0]-(UseCase2),[Actor1]^[Actor0],[Actor1]-(UseCase3),[Actor0],(UseCase0),(UseCase1),(UseCase2),(UseCase3),[Actor1].png)
+![Diagrama de Caso de Uso](https://github.com/bigpans/req-documentacao/blob/master/arquivos/caso%20de%20uso/casodeuso.png;dir:TB;scale:100;)
