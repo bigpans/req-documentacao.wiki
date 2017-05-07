@@ -44,6 +44,10 @@
    - **Descrição**: _Responsável pela documentação e desenvolvimento do projeto._  
    - **Responsabilidades**: _Documentar o desenvolvimento e planejamento do projeto à fim de que seja o mais descritivo e breve possível._
 
+ 4. **Nome**: _Maurício da Cunha Blum_  
+   - **Descrição**: _Responsável pelos mapas de empatia e administração do repositório._  
+   - **Responsabilidades**: _Administrar o repositório e desenvolvimento e commits dos mapa de empatia._
+
 ##  Descrição do Produto  
 
 Para pessoas interessadas em descartar produtos eletrônicos, mas sem conhecimento sobre os locais apropriados para isso.  
