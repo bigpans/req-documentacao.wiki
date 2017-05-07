@@ -50,6 +50,9 @@ O aplicativo informará locais corretos para o descarte do lixo eletrônico, evi
    - **Descrição**: _Aluno participante da criação e desenvolvimento do projeto_  
    - **Responsabilidades**: _Responsável pelo gerenciamento, análise e desenvolvimento do projeto_   
 
+ 2. **Nome**: _Nícolas de Souza Wojcichoski_  
+   - **Descrição**: _Especificação de requisitos e desenvolvimento do projeto._  
+   - **Responsabilidades**: _Apresenta propostas de soluções técnicas para resolução do problema e fabrica o documento de requisitos não funcionais do projeto._   
 
 ## 4. Descrição do Produto  
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
