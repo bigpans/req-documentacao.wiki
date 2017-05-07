@@ -1,7 +1,7 @@
 # Documento de Visão  
   
 ## 1. Objetivo  
-_O sistema será focado no auxilio, orientação e conscientização do usuário quanto aos problemas que podem ser ocasionados pelo descarte impróprio de materias eletrônicos. focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
+ O sistema será focado no auxilio, orientação e conscientização do usuário quanto aos problemas que podem ser ocasionados pelo descarte impróprio de materias eletrônicos. focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
  O objetivo da aplicação é fazer com que as pessoas descartem os lixos eletrônicos que possuem em suas casas da melhor forma possível visando o seu proprio bem e o bem comum.
 
 ## 2. Descrição do Problema
