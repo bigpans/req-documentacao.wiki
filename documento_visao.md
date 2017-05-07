@@ -93,11 +93,10 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
   Para disponibilizar o sistema via navegador web, será utilizado um servidor rodando uma distribuição do sistema operacional Linux e o container de aplicações Docker. Para o sistema ser acessado via internet, deverá haver um endereço IP externo válido na internet que aponte para o endereço IP do servidor em sua rede local. 
 
 ## 7. Restrições  
-_Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
-Exemplos de Restrições:  
-**Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
-**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Internet Explorer versão 4.0 e Mozilla Firefox;  
-**Operacionais** - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)_
+_  
+**Funcionais/Negócio** - O cadastro de empresas só será efetuado caso a empresa forneça os dados necessários válidos. (CNPJ, Razão Social, Nome Fantasia). O cadastro de usuários só será completado após o fornecimento de um e-mail válido, o sistema então irá enviar um e-mail para a verificação do endereço.
+**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Chrome(versão 50 ou superior), Firefox(versão 40 ou superior) e Microsoft Edge, assim como nos navegadors móveis, como o Chrome para Android e o Safari do iOS;  
+**Operacionais** - Caso o dispositivo do usuário não possua conexão com a Internet, ele não será capaz de utilizar o aplicativo, que irá exibir uma mensagem pedindo ao usuário para se conectar. 
  
 
 
