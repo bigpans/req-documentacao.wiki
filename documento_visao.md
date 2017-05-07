@@ -92,6 +92,8 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 
   Para disponibilizar o sistema via navegador web, será utilizado um servidor rodando uma distribuição do sistema operacional Linux e o container de aplicações Docker. Para o sistema ser acessado via internet, deverá haver um endereço IP externo válido na internet que aponte para o endereço IP do servidor em sua rede local. 
 
+  No desenvolvimento do sistema serão utilizadas diversas ferramentas como a IDE Spring Tool Suite versão 3.8.4, o Sublime Text 3 e o pgAdmin 4. Os desenvolvedores do time de desenvolvimento irão necessitar computadores com no mínimo 6 GB de memória RAM para implementarem o sistema. 
+
 ## 7. Restrições  
  
 **Funcionais/Negócio** - O cadastro de empresas só será efetuado caso a empresa forneça os dados necessários válidos. (CNPJ, Razão Social, Nome Fantasia). O cadastro de usuários só será completado após o fornecimento de um e-mail válido, o sistema então irá enviar um e-mail para a verificação do endereço.
