@@ -63,14 +63,10 @@
 * Apesar de possuir código fechado, o sistema ficará disponível na web e será de livre utilização.
 
 ## Legal
-<sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
-
 * O sistema será de propriedade do IFRS - Campus Canoas.
 * O software ficará disponível para uso externo ao IFRS, onde será implementado, através da internet.
 
-
 ## Padrões
-<sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  
 * A metodologia de desenvolvimento será o _Scrum_. 
 * A linguagem de programação do back-end da aplicação será o Java 8, utilizando o framework _Spring Boot_ versão 1.5.3 (https://projects.spring.io/spring-boot/).
 * Para o controle de acesso de usuários e o gerenciamento da segurança de páginas e funcionalidades restritas será utilizado o framework _Spring Security_ versão 5.0.0.
