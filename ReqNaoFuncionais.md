@@ -21,7 +21,7 @@
 * O sistema deverá ter uma cobertura de no mínimo 98% da regra de negócio em testes unitários.
 * Os testes unitários deverão ser implementados utilizando o framework JUnit (http://junit.org/junit4/).
 * Após a construção (build) do sistema um arquivo “.jar” deverá ser gerado. O arquivo “.jar” gerado deverá ser instalado em um container “Docker” (https://www.docker.com/) que deverá estar instalado em um servidor Linux.
-* O sistema deverá funcionar no navegador Google Chrome na versão 58.0.3029.96 e no navegador Mozilla Firefox na versão 53.0.2.
+* O sistema deverá funcionar no navegador Google Chrome(versão 50 ou superior), Mozilla Firefox(versão 40 ou superior) e Microsoft Edge.
 
 ## Interfaces com Usuário
 * A interface do usuário deve estar completamente de acordo com o protótipo aprovado pelo dono do produto, para qualquer alteração nos padrões da interface os protótipos deverão ser previamente atualizados e uma nova aprovação será necessária.  
