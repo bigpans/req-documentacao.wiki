@@ -14,6 +14,10 @@ A descrição da regra X ...
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
+Mensagem a ser apresentada ao usuário (**Sem conexão com o servidor**]  
 ### MSG002:  
-Mensagem a ser apresentada...
+Mensagem a ser apresentada ao usuário (**Atualize sua aplicação**]
+### MSG003:  
+Mensagem a ser apresentada ao usuário (**Endereço não localizado**]
+### MSG004:  
+Mensagem a ser apresentada ao usuário (**Ative sua localização**]      
