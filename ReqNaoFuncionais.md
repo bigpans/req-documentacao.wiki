@@ -27,6 +27,8 @@
 * A interface do usuário deve estar completamente de acordo com o protótipo aprovado pelo dono do produto, para qualquer alteração nos padrões da interface os protótipos deverão ser previamente atualizados e uma nova aprovação será necessária.  
 * As cores de fundo padrões dos menus de navegação e do cabeçalho do sistema deverão seguir os padrões de cores da empresa responsável pelo mesmo.
 * Para os formulários e tabelas contidos no sistema a cor de fundo deverá ser  #e7e3e3 (Whisper).
+* O sistema não deverá utilizar tamanhos de letras muito pequenas, todas as fontes deverão ter um tamanho mínimo 12 pixels.
+* O sistema não deverá possuir letras em cores com baixo contraste.
 
 ## Padrão de Navegação e Leiaute
 * No cabeçalho do sistema haverá menus relacionados a sessão do usuário e as configurações do mesmo.
@@ -37,7 +39,12 @@
 * Todos os formulários de cadastro e/ou edição de registros deverão possuir um botão para submeter os dados inseridos e/ou modificados e um botão para voltar para a tabela correspondente ao formulário.
 
 ## Consistência das Interfaces com Usuário
-<sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
+* O controle de navegação entre as páginas do sistema deverá ocorrer através dos menus na lateral esquerda e dos links de configurações e notificações no canto direito do cabeçalho do sistema.
+* Quando o sistema for exibido em uma janela com menos de 770 pixels de largura, os menus da lateral esquerda deverão sair da lateral e deverão ser exibidos abaixo do cabeçalho ocupando toda a largura disponível.
+* Será permitido também redirecionar o usuário entre as páginas através de links ou botões dentro do contexto da página atual, por exemplo através dos botões de editar dentro de tabelas, que deverão redirecionar o usuário para uma página de edição de registro com um formulário. 
+* A resolução mínima do sistema deverá ter 350 pixels de largura(width) e o conteúdo das páginas deverão se redimensionar automaticamente em resoluções superiores.
+* Todo o campo de entrada de dados, deverá possuir uma limitação máxima de caracteres que poderão ser digitados.
+* O sistema deverá eliminar a necessidade de digitação de pontos, barras e traços em campos de CEP, CPF, CNPJ, data e valores monetários. Todos estes campos deverão possuir uma máscara que irão inserir estes caracteres especiais automaticamente.
 
 ## Interfaces com Sistemas Externos
 * O sistema utilizará a api do Google Maps (https://developers.google.com/maps/documentation/javascript/adding-a-google-map) para exibir os locais de descarte de lixos eletrônicos em um mapa para os usuários, os dados dos locais serão enviados para a API do  Google Maps no formato de objetos Javascript. Esta API possui limite máximo de quotas de consultas por período de tempo, conforme a utilização do sistema for crescendo será necessário atualizar o contrato de utilização da API.
