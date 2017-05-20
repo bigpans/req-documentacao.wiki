@@ -9,11 +9,11 @@
 ## Fluxo Principal de Eventos:
 P1. O ator solicita pesquisar pontos de coleta de lixo eletrônico .  
 P2. O sistema apresenta a lista de equipamentos. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe o equipamento. ([A1](#a1))   
-P4. O sistema apresenta o campo de cep. ()
-P5. O ator preenche o campo de cep. ()
-P6. O sistema mostra o mapa com os pontos encontrados. ()
-P7. O usuário escolhe um ponto. ()
+P3. O ator escolhe o equipamento. ([A1](#a1))      
+P4. O sistema apresenta o campo de cep.     
+P5. O ator preenche o campo de cep.    
+P6. O sistema mostra o mapa com os pontos encontrados.     
+P7. O usuário escolhe um ponto.    
 P8. O sistema mostra as informações da empresa localizada naquele ponto. ()
 
 ## Fluxos Alternativos:  
