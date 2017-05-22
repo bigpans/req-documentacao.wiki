@@ -1,6 +1,6 @@
 # CdU001 - Pesquisar locais de coleta
 
-**Resumo**: pesquisar locais que fazem a coleta lixo eletrônico escolhido.  
+**Resumo**: pesquisar locais que fazem a coleta do lixo eletrônico escolhido.  
 **Tipo**: Concreto     
 **Atores**:  
  - *Primário*: Usuário/cliente do sistema  
