@@ -4,7 +4,7 @@
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
  - *Primário*: Gerente 
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Secundário*: Funcionário 
 
 ## Fluxo Principal de Eventos:
 P1.O ator acessa a área da empresa.
