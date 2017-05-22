@@ -1,7 +1,7 @@
 # CdU001 - Pesquisar locais de coleta
 
-**Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto 
+**Resumo**: pesquisar locais que fazem a coleta lixo eletrônico escolhido.  
+**Tipo**: Concreto     
 **Atores**:  
  - *Primário*: Usuário/cliente do sistema  
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
