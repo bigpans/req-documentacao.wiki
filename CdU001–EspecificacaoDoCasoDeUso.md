@@ -3,7 +3,7 @@
 **Resumo**: resumo do caso de uso.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
- - *Primário*: Definir o ator primário  
+ - *Primário*: Usuário/cliente do sistema  
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
 
 ## Fluxo Principal de Eventos:
