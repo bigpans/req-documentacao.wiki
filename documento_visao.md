@@ -70,7 +70,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Benefício**: Importante
  - **Funcionalidades**:
         Descrição: Solicitar exclusão da empresa.  
- - **Nome da funcionalidade**:  excluir empresa  
+ - **Nome da funcionalidade**:  Excluir empresa  
  - **Atores Envolvidos**: Empresas 
 
 ### 3. Selecionar tipo de usuário  
@@ -87,7 +87,42 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        tomado como referência para busca.  
  - **Nome da funcionalidade**: Inserir informações para busca  
  - **Atores Envolvidos**: Clientes/usuários do software
-   
+
+### 3.1.1.  Definir raio de busca 
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Definir um raio para filtrar os resultados da busca  
+ - **Nome da funcionalidade**: Definir raio 
+ - **Atores Envolvidos**: Clientes/usuários do software  
+
+### 3.1.2  Selecionar empresa destino  
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Selecionar uma empresa dentre os resultados da busca  
+ - **Nome da funcionalidade**: Selecionar empresa 
+ - **Atores Envolvidos**: Clientes/usuários do software  
+
+### 3.1.2.1  Solicitar coleta à domicilio 
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Solicitar coleta à domicilio, direcionar ao Formulário de cadastro de usuário 
+ - **Nome da funcionalidade**: Solicitar coleta à domicilio 
+ - **Atores Envolvidos**: Clientes/usuários do software  
+
+### 3.1.2.1.1  Cadastrar Endereço de coleta para usuário ativo
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Solicitar dados de onde será realizada a coleta do material ao usuário.  
+ - **Nome da funcionalidade**: Cadastrar Endereço de coleta 
+ - **Atores Envolvidos**: Clientes/usuários do software  
+  
+
+### 3.2.  Encerrar busca  
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Encerrar busca e retornar a tela de seleção de tipo de usuário.  
+ - **Nome da funcionalidade**: Encerrar Busca 
+ - **Atores Envolvidos**: Clientes/usuários do software
 
 
 
@@ -105,7 +140,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  
 **Funcionais/Negócio** - O cadastro de empresas só será efetuado caso a empresa forneça os dados necessários válidos. (CNPJ, Razão Social, Nome Fantasia). O cadastro de usuários só será completado após o fornecimento de um e-mail válido, o sistema então irá enviar um e-mail para a verificação do endereço.
 
-**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Chrome(versão 50 ou superior), Firefox(versão 40 ou superior) e Microsoft Edge, assim como nos navegadors móveis, como o Chrome para Android e o Safari do iOS;  
+**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Chrome(versão 50 ou superior), Firefox(versão 40 ou superior) e Microsoft Edge, assim como nos navegadores móveis, como o Chrome para Android e o Safari do iOS;  
 
 **Operacionais** - Caso o dispositivo do usuário não possua conexão com a Internet, ele não será capaz de utilizar o aplicativo, que irá exibir uma mensagem pedindo ao usuário para se conectar.
  
