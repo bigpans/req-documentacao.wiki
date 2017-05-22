@@ -10,7 +10,7 @@
 P1.O ator acessa a área da empresa.  
 P2. O ator solicita cadastrar uma nova empresa.  
 P3. O sistema apresenta um formulário para cadastro dos dados da empresa.  
-P4. O ator preenche os dados da empresa no formulário.
+P4. O ator preenche os dados da empresa no formulário.  
 P5. O ator solicita salvar os dados inseridos no formulário.  
 P6. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
 P7. O ator confirma o cadastro dos dados.  
@@ -23,14 +23,15 @@ P9. O caso de uso se encerra.
 
 <a name="a1"/>    
 
-### A1 Alterar dados do cadastro da empresa
-A1.1. Em P2, caso a empresa já esteja cadastrada no sistema, o ator deverá se autenticar no sistema.
-A1.2. O sistema retornará um painel para gerenciamento da empresa.
-A1.3. O ator solicita editar dados da empresa.
-A1.4. O sistema apresenta um formulário para edição dos dados da empresa, similar ao formulário de cadastro de empresa.
-A1.5. O ator altera os dados da empresa no formulário e salva.
-A1.6. O ator confirma a edição dos dados.
-A1.7. O sistema exibe uma mensagem de edição efetuada com sucesso.
+### A1 Alterar dados do cadastro da empresa  
+A1.1. Em P2, caso a empresa já esteja cadastrada no sistema, o ator deverá se autenticar no sistema.  
+A1.2. O sistema retornará um painel para gerenciamento da empresa.  
+A1.3. O ator solicita editar dados da empresa.  
+A1.4. O sistema apresenta um formulário para edição dos dados da empresa, similar ao formulário de cadastro de empresa. 
+ 
+A1.5. O ator altera os dados da empresa no formulário e salva.  
+A1.6. O ator confirma a edição dos dados.  
+A1.7. O sistema exibe uma mensagem de edição efetuada com sucesso.  
 A1.8. O caso de uso se encerra.
 
 
