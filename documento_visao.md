@@ -64,15 +64,48 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
      Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem.  
  - **Nome da funcionalidade**: Cadastrar empresa  
  - **Atores Envolvidos**: Empresas
- - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png       
+ - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png 
 
-### 3. Selecionar tipo de usuário  
+### 2. Selecionar tipo de usuário "Empresa"  
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+     Descrição: Selecionar a categoria de uso "Empresa"  
+ - **Nome da funcionalidade**: Selecionar tipo de usuário "Empresa"    
+ - **Atores Envolvidos**: Empresas
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
+
+### 2.1 Logar como "Empresa"  
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+     Descrição: Solicitar ao usuário "Empresa" os dados do login 
+ - **Nome da funcionalidade**: Selecionar tipo de usuário "Empresa"    
+ - **Atores Envolvidos**: Empresas
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
+
+### 2.1 Logar como "Empresa"  
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+     Descrição: Solicitar ao usuário "Empresa" os dados do login 
+ - **Nome da funcionalidade**: Logar como "Empresa"    
+ - **Atores Envolvidos**: Empresas
+ - **Tela**: ##    
+      
+### 2.2  Selecionar "Cadastrar empresa"
  - **Benefício**: Importante  
  - **Funcionalidades**:
-         Descrição: Solicitar ao usuário que selecione sua categoria de uso   
- - **Nome da funcionalidade**:  Selecionar tipo de usuário  
- - **Atores Envolvidos**: Clientes/usuários do software 
- - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png 
+     Descrição: Selecionar "Cadastrar empresa" 
+ - **Nome da funcionalidade**: Selecionar "Cadastrar empresa" 
+ - **Atores Envolvidos**: Empresas 
+ - **Tela**: ##  
+
+### 2.2.1 Informar dados de empresa
+ - **Benefício**: Importante  
+ - **Funcionalidades**:
+         Descrição: Informar dados da empresa a ser cadastrada  
+ - **Nome da funcionalidade**:  Cadastrar empresa  
+ - **Atores Envolvidos**: Empresas 
+ - **Tela**: ##  
+
 
 ### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
@@ -145,7 +178,15 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Enviar e-mail de confirmação ao usuário.  
  - **Nome da funcionalidade**: Enviar e-mail de confirmação 
  - **Atores Envolvidos**: Clientes/usuários do software
- - **Tela**: ## 
+ - **Tela**: ##  
+
+### 3.1.2.1  Traçar Rota do usuário ao ponto de coleta
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Traçar rota à partir da localização do usuário ao ponto de coleta selecionado.  
+ - **Nome da funcionalidade**: Traçar Rota 
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##   
   
 
 ### 3.2.  Encerrar busca  
