@@ -156,30 +156,29 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##
 
-### 2.1.2.1.1.2  Enviar e-mail de confirmação
- - **Benefício**: Importante
- - **Funcionalidades**:  
-       Descrição: Enviar e-mail de confirmação ao usuário.  
- - **Nome da funcionalidade**: Enviar e-mail de confirmação 
- - **Atores Envolvidos**: Clientes/usuários do software
- - **Tela**: ##  
-
 ### 2.1.2.1  Traçar Rota do usuário ao ponto de coleta
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Traçar rota à partir da localização do usuário ao ponto de coleta selecionado.  
  - **Nome da funcionalidade**: Traçar Rota 
  - **Atores Envolvidos**: Clientes/usuários do software
- - **Tela**: ##   
-  
+ - **Tela**: ##     
 
-### 2.2.  Encerrar busca  
+### 3.  Encerrar busca  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Encerrar busca e retornar a tela de seleção de tipo de usuário.  
  - **Nome da funcionalidade**: Encerrar Busca 
- - **Atores Envolvidos**: Clientes/usuários do software
- - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png
+ - **Atores Envolvidos**: Clientes/Empresas/usuários do software
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
+
+### 4. Enviar e-mail de confirmação
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Enviar e-mail de confirmação ao usuário.  
+ - **Nome da funcionalidade**: Enviar e-mail de confirmação 
+ - **Atores Envolvidos**: Clientes/Empresas/usuários do software
+ - **Tela**: ##  
 
 
 
