@@ -90,6 +90,15 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##  
 
+1. Selecionar tipo de usuário "Usuário"
+
+Benefício: Importante
+Funcionalidades:
+Descrição: Selecionar a categoria de uso "Usuário"
+Nome da funcionalidade: Selecionar tipo de usuário "Usuário"
+Atores Envolvidos: Empresas
+Tela: ## 
+
 
 ### 2.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
