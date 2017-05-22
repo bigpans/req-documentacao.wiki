@@ -63,7 +63,8 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Funcionalidades**:  
      Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem.  
  - **Nome da funcionalidade**: Cadastrar empresa  
- - **Atores Envolvidos**: Empresas      
+ - **Atores Envolvidos**: Empresas
+ - **Tela**: https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png      
 
 ### 2. Excluir empresas
  - **Benefício**: Importante
