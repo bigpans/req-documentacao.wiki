@@ -90,15 +90,13 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##  
 
-1. Selecionar tipo de usuário "Usuário"
-
-Benefício: Importante
-Funcionalidades:
-Descrição: Selecionar a categoria de uso "Usuário"
-Nome da funcionalidade: Selecionar tipo de usuário "Usuário"
-Atores Envolvidos: Empresas
-Tela: ## 
-
+### 2. Selecionar tipo de usuário "Usuário"  
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+     Descrição: Selecionar a categoria de uso "Usuário"  
+ - **Nome da funcionalidade**: Selecionar tipo de usuário "Usuário"    
+ - **Atores Envolvidos**: Usuário
+ - **Tela**: ##  
 
 ### 2.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
@@ -114,7 +112,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Definir um raio para filtrar os resultados da busca  
  - **Nome da funcionalidade**: Definir raio 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##IV017 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_17.png  
 
 ### 2.1.2  Selecionar empresa destino  
@@ -122,7 +120,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Selecionar uma empresa dentre os resultados da busca  
  - **Nome da funcionalidade**: Selecionar empresa 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##IV003 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_3.png  
 
 ### 2.1.2.1  Solicitar coleta à domicilio
@@ -130,7 +128,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Solicitar coleta à domicilio, direcionar ao Formulário de cadastro de usuário 
  - **Nome da funcionalidade**: Solicitar coleta à domicilio 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##IV004 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_4.png  
 
 ### 2.1.2.1.1  Cadastrar Endereço de coleta para usuário ativo
@@ -138,7 +136,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Solicitar dados de onde será realizada a coleta do material ao usuário.  
  - **Nome da funcionalidade**: Cadastrar Endereço de coleta 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##IV010 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_10.png 
 
 ### 2.1.2.1.1.1  Concluir solicitação de coleta
@@ -146,7 +144,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Finalizar solicitação de coleta no endereço cadastrado pelo usuário.  
  - **Nome da funcionalidade**: Concluir solicitação de coleta 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##  
 
 ### 2.1.2.1.1.2  Cancelar Preenchimento de formulário
@@ -154,7 +152,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Cancelar formulário e retornar a tela de Coleta à domicílio ou traçar rota.  
  - **Nome da funcionalidade**: Cancelar Preenchimento de formulário 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##  
 
 ### 2.1.2.1.1.1.1  Voltar para o Inicio
@@ -162,7 +160,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Retornar a tela de seleção de tipo de usuário.  
  - **Nome da funcionalidade**: Voltar para o início. 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##
 
 ### 2.1.2.1  Traçar Rota do usuário ao ponto de coleta
@@ -170,7 +168,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Traçar rota à partir da localização do usuário ao ponto de coleta selecionado.  
  - **Nome da funcionalidade**: Traçar Rota 
- - **Atores Envolvidos**: Clientes/usuários do software
+ - **Atores Envolvidos**: Usuário
  - **Tela**: ##     
 
 ### 3.  Encerrar busca  
@@ -178,7 +176,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Encerrar busca e retornar a tela de seleção de tipo de usuário.  
  - **Nome da funcionalidade**: Encerrar Busca 
- - **Atores Envolvidos**: Clientes/Empresas/usuários do software
+ - **Atores Envolvidos**: Usuário/Empresa
  - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
 
 ### 4. Enviar e-mail de confirmação
@@ -186,7 +184,7 @@ Tela: ##
  - **Funcionalidades**:  
        Descrição: Enviar e-mail de confirmação ao usuário.  
  - **Nome da funcionalidade**: Enviar e-mail de confirmação 
- - **Atores Envolvidos**: Clientes/Empresas/usuários do software
+ - **Atores Envolvidos**: Usuário/Empresa
  - **Tela**: ##  
 
 
