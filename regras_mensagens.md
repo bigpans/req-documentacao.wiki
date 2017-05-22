@@ -24,7 +24,7 @@ Apenas o gerente pode gerenciar os dados da empresa.
 ### RNG010
 A empresa deverá aceitar os termos e condições propostos para concluir seu cadastramento.  
 ### RNG010
-A empresa deverá cadastrar, no mínimo, um tipo de lixo eletrônico presente em uma predefinida.   
+A empresa deverá cadastrar, no mínimo, um tipo de lixo eletrônico presente em uma lista predefinida.   
 ### RNG011
 
 ***
