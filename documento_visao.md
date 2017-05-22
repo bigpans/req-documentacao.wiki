@@ -62,27 +62,27 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 ### 1. Cadastrar empresa  
  - **Benefício**: Critico 
  - **Funcionalidades**:  
-     Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem./ Nome da funcionalidade: Cadastrar empresa
-       - Atores Envolvidos: empresas      
+     Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem./ Nome da funcionalidade: Cadastrar empresa  
+- Atores Envolvidos: empresas      
 
 ### 2. Excluir empresas
  - **Benefício**: Importante
  - **Funcionalidades**:
-        Descrição: Solicitar exclusão da empresa. /Nome da funcionalidade: excluir empresa
-       - Atores Envolvidos: Empresas 
+        Descrição: Solicitar exclusão da empresa. /Nome da funcionalidade: excluir empresa  
+- Atores Envolvidos: Empresas 
 
 ### 3. Selecionar tipo de usuário  
  - **Benefício**: Importante  
  - **Funcionalidades**:
-         Descrição: Solicitar ao usuário que selecione sua categoria de uso /Nome da funcionalidade: Selecionar tipo de usuário
-       - Atores Envolvidos: Clientes/usuários do software  
+         Descrição: Solicitar ao usuário que selecione sua categoria de uso /Nome da funcionalidade: Selecionar tipo de usuário  
+- Atores Envolvidos: Clientes/usuários do software  
 
 ### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Escolher, na lista pré-definida de nomes de equipamentos, o produto a ser descartado, e o CEP do local 
        tomado como referência para busca. /Nome da funcionalidade: Inserir informações para busca  
-       - Atores Envolvidos: Clientes/usuários do software
+- Atores Envolvidos: Clientes/usuários do software
    
 
 
