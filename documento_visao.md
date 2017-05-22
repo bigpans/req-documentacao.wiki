@@ -64,21 +64,15 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
      Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem.  
  - **Nome da funcionalidade**: Cadastrar empresa  
  - **Atores Envolvidos**: Empresas
- - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png      
-
-### 2. Excluir empresas
- - **Benefício**: Importante
- - **Funcionalidades**:
-        Descrição: Solicitar exclusão da empresa.  
- - **Nome da funcionalidade**:  Excluir empresa  
- - **Atores Envolvidos**: Empresas 
+ - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png       
 
 ### 3. Selecionar tipo de usuário  
  - **Benefício**: Importante  
  - **Funcionalidades**:
          Descrição: Solicitar ao usuário que selecione sua categoria de uso   
  - **Nome da funcionalidade**:  Selecionar tipo de usuário  
- - **Atores Envolvidos**: Clientes/usuários do software  
+ - **Atores Envolvidos**: Clientes/usuários do software 
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png 
 
 ### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
@@ -87,34 +81,39 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        tomado como referência para busca.  
  - **Nome da funcionalidade**: Inserir informações para busca  
  - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##IV002 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_2.png
 
 ### 3.1.1.  Definir raio de busca 
  - **Benefício**: Importante
  - **Funcionalidades**:  
        Descrição: Definir um raio para filtrar os resultados da busca  
  - **Nome da funcionalidade**: Definir raio 
- - **Atores Envolvidos**: Clientes/usuários do software  
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##IV017 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_17.png  
 
 ### 3.1.2  Selecionar empresa destino  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Selecionar uma empresa dentre os resultados da busca  
  - **Nome da funcionalidade**: Selecionar empresa 
- - **Atores Envolvidos**: Clientes/usuários do software  
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##IV003 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_3.png  
 
-### 3.1.2.1  Solicitar coleta à domicilio 
+### 3.1.2.1  Solicitar coleta à domicilio
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Solicitar coleta à domicilio, direcionar ao Formulário de cadastro de usuário 
  - **Nome da funcionalidade**: Solicitar coleta à domicilio 
- - **Atores Envolvidos**: Clientes/usuários do software  
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##IV004 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_4.png  
 
 ### 3.1.2.1.1  Cadastrar Endereço de coleta para usuário ativo
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Solicitar dados de onde será realizada a coleta do material ao usuário.  
  - **Nome da funcionalidade**: Cadastrar Endereço de coleta 
- - **Atores Envolvidos**: Clientes/usuários do software  
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##IV010 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_10.png  
   
 
 ### 3.2.  Encerrar busca  
@@ -123,7 +122,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Encerrar busca e retornar a tela de seleção de tipo de usuário.  
  - **Nome da funcionalidade**: Encerrar Busca 
  - **Atores Envolvidos**: Clientes/usuários do software
-
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png
 
 
 
