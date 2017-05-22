@@ -113,7 +113,39 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Solicitar dados de onde será realizada a coleta do material ao usuário.  
  - **Nome da funcionalidade**: Cadastrar Endereço de coleta 
  - **Atores Envolvidos**: Clientes/usuários do software
- - **Tela**: ##IV010 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_10.png  
+ - **Tela**: ##IV010 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_10.png 
+
+### 3.1.2.1.1.1  Concluir solicitação de coleta
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Finalizar solicitação de coleta no endereço cadastrado pelo usuário.  
+ - **Nome da funcionalidade**: Concluir solicitação de coleta 
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##  
+
+### 3.1.2.1.1.2  Cancelar Preenchimento de formulário
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Cancelar formulário e retornar a tela de Coleta à domicílio ou traçar rota.  
+ - **Nome da funcionalidade**: Cancelar Preenchimento de formulário 
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##  
+
+### 3.1.2.1.1.1.1  Voltar para o Inicio
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Retornar a tela de seleção de tipo de usuário.  
+ - **Nome da funcionalidade**: Voltar para o início. 
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ##
+
+### 3.1.2.1.1.2  Enviar e-mail de confirmação
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Enviar e-mail de confirmação ao usuário.  
+ - **Nome da funcionalidade**: Enviar e-mail de confirmação 
+ - **Atores Envolvidos**: Clientes/usuários do software
+ - **Tela**: ## 
   
 
 ### 3.2.  Encerrar busca  
