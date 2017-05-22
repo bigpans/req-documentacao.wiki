@@ -1,7 +1,7 @@
 # CdU001 - Pesquisar locais de coleta
 
 **Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Tipo**: Concreto 
 **Atores**:  
  - *Primário*: Usuário/cliente do sistema  
  - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
