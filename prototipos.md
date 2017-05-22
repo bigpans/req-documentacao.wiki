@@ -52,3 +52,9 @@ Link para navegabilidade: https://app.moqups.com/PontosDeColeta2017/fZ10w7UeVi/v
 
 ##IV017  
 ![Interface Visual 17](https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_17.png "Interface Visual 17")
+
+##IV018  
+![Interface Visual 18](https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_18.png "Interface Visual 18")
+
+##IV019  
+![Interface Visual 19](https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_19.png "Interface Visual 19")
