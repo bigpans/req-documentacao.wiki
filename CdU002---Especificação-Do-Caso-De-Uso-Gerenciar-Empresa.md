@@ -7,16 +7,17 @@
  - *Secundário*: Funcionário 
 
 ## Fluxo Principal de Eventos:
-P1.O ator acessa a área da empresa.
-P2. O ator solicita cadastrar uma nova empresa.
-P3. O sistema apresenta um formulário para cadastro dos dados da empresa.
+P1.O ator acessa a área da empresa.  
+P2. O ator solicita cadastrar uma nova empresa.  
+P3. O sistema apresenta um formulário para cadastro dos dados da empresa.  
 P4. O ator preenche os dados da empresa no formulário.
-P5. O ator solicita salvar os dados inseridos no formulário.
-P6. O sistema apresenta uma mensagem solicitando confirmação do cadastro.
-P7. O ator confirma o cadastro dos dados.
-P8. O sistema exibe uma mensagem de cadastro efetuado com sucesso.
-P8. O sistema exibe um botão para o ator se autenticar no sistema.
-P9. O caso de uso se encerra.
+P5. O ator solicita salvar os dados inseridos no formulário.  
+P6. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
+P7. O ator confirma o cadastro dos dados.  
+P8. O sistema exibe uma mensagem de cadastro efetuado com sucesso.  
+P8. O sistema exibe um botão para o ator se autenticar no sistema.  
+P9. O caso de uso se encerra.  
+
 
 ## Fluxos Alternativos:  
 
