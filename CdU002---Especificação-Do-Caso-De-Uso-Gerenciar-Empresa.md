@@ -28,8 +28,7 @@ A1.1. Em P2, caso a empresa já esteja cadastrada no sistema, o ator deverá se 
 A1.2. O sistema retornará um painel para gerenciamento da empresa.  
 A1.3. O ator solicita editar dados da empresa.  
 A1.4. O sistema apresenta um formulário para edição dos dados da empresa, similar ao formulário de cadastro de empresa. 
- 
-A1.5. O ator altera os dados da empresa no formulário e salva.  
+ A1.5. O ator altera os dados da empresa no formulário e salva.  
 A1.6. O ator confirma a edição dos dados.  
 A1.7. O sistema exibe uma mensagem de edição efetuada com sucesso.  
 A1.8. O caso de uso se encerra.
