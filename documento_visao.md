@@ -32,21 +32,20 @@
 ### Time de Desenvolvimento
 
  1. **Nome**: _Newton Torres Winter_  
-   - **Descrição**: _Aluno participante da criação e desenvolvimento do projeto_  
-   - **Responsabilidades**: _Responsável pelo gerenciamento, análise e desenvolvimento do projeto_   
+   - **Descrição**: _Responsável pela criação de protótipos de telas e desenvolvimento do projeto. Gerenciamento, análise e desenvolvimento do projeto_   
 
  2. **Nome**: _Nícolas de Souza Wojcichoski_  
-   - **Descrição**: _Especificação de requisitos e desenvolvimento do projeto._  
-   - **Responsabilidades**: _Apresenta propostas de soluções técnicas para resolução do problema e fabrica o documento de requisitos não funcionais do projeto._   
+   - **Descrição**: _Especificação de requisitos e desenvolvimento do projeto. Apresenta propostas de soluções técnicas para resolução do problema e fabrica o documento de requisitos não funcionais do projeto._   
 
 
  3. **Nome**: _Matheus da Costa Rodrigues_  
-   - **Descrição**: _Responsável pela documentação e desenvolvimento do projeto._  
-   - **Responsabilidades**: _Documentar o desenvolvimento e planejamento do projeto à fim de que seja o mais descritivo e breve possível._
+   - **Descrição**: _Responsável pela documentação e desenvolvimento do projeto. Documentar o desenvolvimento e planejamento do projeto à fim de que seja o mais descritivo e breve possível._
 
  4. **Nome**: _Maurício da Cunha Blum_  
-   - **Descrição**: _Responsável pelos mapas de empatia e administração do repositório._  
-   - **Responsabilidades**: _Administrar o repositório e desenvolvimento e commits dos mapa de empatia._
+   - **Descrição**: _Responsável pelos mapas de empatia, criação de protótipos de telas e administração do repositório. Administrar o repositório e desenvolvimento._  
+
+ 4. **Nome**: _Monique de Moraes Quines_  
+   - **Descrição**: _Responsável pela elaboração dos casos de uso e documentação do projeto. Administrar o repositório e desenvolvimento._
 
 ##  Descrição do Produto  
 
