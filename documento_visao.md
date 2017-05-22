@@ -71,16 +71,16 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
         Descrição: Solicitar exclusão da empresa. /Nome da funcionalidade: excluir empresa
        - Atores Envolvidos: Empresas 
 
-### 3. Selecionar tipo de usuário
- - **Benefício**: Importante
+### 3. Selecionar tipo de usuário  
+ - **Benefício**: Importante  
  - **Funcionalidades**:
          Descrição: Solicitar ao usuário que selecione sua categoria de uso /Nome da funcionalidade: Selecionar tipo de usuário
        - Atores Envolvidos: Clientes/usuários do software  
 
-### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico   
-       - **Benefício**: Critico  
-       - **Funcionalidades**:  
-        Descrição: Escolher, na lista pré-definida de nomes de equipamentos, o produto a ser descartado, e o cep do local 
+### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
+ - **Benefício**: Critico  
+ - **Funcionalidades**:  
+       Descrição: Escolher, na lista pré-definida de nomes de equipamentos, o produto a ser descartado, e o CEP do local 
        tomado como referência para busca. /Nome da funcionalidade: Inserir informações para busca  
        - Atores Envolvidos: Clientes/usuários do software
    
