@@ -58,15 +58,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Cadastrar empresa  
- - **Benefício**: Critico 
- - **Funcionalidades**:  
-     Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem.  
- - **Nome da funcionalidade**: Cadastrar empresa  
- - **Atores Envolvidos**: Empresas
- - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png 
-
-### 2. Selecionar tipo de usuário "Empresa"  
+### 1. Selecionar tipo de usuário "Empresa"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
      Descrição: Selecionar a categoria de uso "Empresa"  
@@ -74,15 +66,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
 
-### 2.1 Logar como "Empresa"  
- - **Benefício**: Importante
- - **Funcionalidades**:  
-     Descrição: Solicitar ao usuário "Empresa" os dados do login 
- - **Nome da funcionalidade**: Selecionar tipo de usuário "Empresa"    
- - **Atores Envolvidos**: Empresas
- - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
-
-### 2.1 Logar como "Empresa"  
+### 1.1 Logar como "Empresa"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
      Descrição: Solicitar ao usuário "Empresa" os dados do login 
@@ -90,7 +74,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##    
       
-### 2.2  Selecionar "Cadastrar empresa"
+### 1.2  Selecionar "Cadastrar empresa"
  - **Benefício**: Importante  
  - **Funcionalidades**:
      Descrição: Selecionar "Cadastrar empresa" 
@@ -98,16 +82,16 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##  
 
-### 2.2.1 Informar dados de empresa
+### 1.2.1 Informar dados de empresa
  - **Benefício**: Importante  
  - **Funcionalidades**:
-         Descrição: Informar dados da empresa a ser cadastrada  
+         Descrição: Cadastrar uma empresa de recolhimento de lixo eletrônico, informando seu nome, CNPJ, endereço, bairro, cidade, cep, e-mail, telefones e equipamentos aceitos para reciclagem.   
  - **Nome da funcionalidade**:  Cadastrar empresa  
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##  
 
 
-### 3.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
+### 2.1.  Pesquisa de locais/pontos de recolhimento do lixo eletrônico  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Escolher, na lista pré-definida de nomes de equipamentos, o produto a ser descartado, e o CEP do local 
@@ -116,7 +100,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##IV002 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_2.png
 
-### 3.1.1.  Definir raio de busca 
+### 2.1.1.  Definir raio de busca 
  - **Benefício**: Importante
  - **Funcionalidades**:  
        Descrição: Definir um raio para filtrar os resultados da busca  
@@ -124,7 +108,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##IV017 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_17.png  
 
-### 3.1.2  Selecionar empresa destino  
+### 2.1.2  Selecionar empresa destino  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Selecionar uma empresa dentre os resultados da busca  
@@ -132,7 +116,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##IV003 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_3.png  
 
-### 3.1.2.1  Solicitar coleta à domicilio
+### 2.1.2.1  Solicitar coleta à domicilio
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Solicitar coleta à domicilio, direcionar ao Formulário de cadastro de usuário 
@@ -140,7 +124,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##IV004 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_4.png  
 
-### 3.1.2.1.1  Cadastrar Endereço de coleta para usuário ativo
+### 2.1.2.1.1  Cadastrar Endereço de coleta para usuário ativo
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Solicitar dados de onde será realizada a coleta do material ao usuário.  
@@ -148,7 +132,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##IV010 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_10.png 
 
-### 3.1.2.1.1.1  Concluir solicitação de coleta
+### 2.1.2.1.1.1  Concluir solicitação de coleta
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Finalizar solicitação de coleta no endereço cadastrado pelo usuário.  
@@ -156,7 +140,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##  
 
-### 3.1.2.1.1.2  Cancelar Preenchimento de formulário
+### 2.1.2.1.1.2  Cancelar Preenchimento de formulário
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Cancelar formulário e retornar a tela de Coleta à domicílio ou traçar rota.  
@@ -164,7 +148,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##  
 
-### 3.1.2.1.1.1.1  Voltar para o Inicio
+### 2.1.2.1.1.1.1  Voltar para o Inicio
  - **Benefício**: Importante
  - **Funcionalidades**:  
        Descrição: Retornar a tela de seleção de tipo de usuário.  
@@ -172,7 +156,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##
 
-### 3.1.2.1.1.2  Enviar e-mail de confirmação
+### 2.1.2.1.1.2  Enviar e-mail de confirmação
  - **Benefício**: Importante
  - **Funcionalidades**:  
        Descrição: Enviar e-mail de confirmação ao usuário.  
@@ -180,7 +164,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Clientes/usuários do software
  - **Tela**: ##  
 
-### 3.1.2.1  Traçar Rota do usuário ao ponto de coleta
+### 2.1.2.1  Traçar Rota do usuário ao ponto de coleta
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Traçar rota à partir da localização do usuário ao ponto de coleta selecionado.  
@@ -189,7 +173,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Tela**: ##   
   
 
-### 3.2.  Encerrar busca  
+### 2.2.  Encerrar busca  
  - **Benefício**: Critico  
  - **Funcionalidades**:  
        Descrição: Encerrar busca e retornar a tela de seleção de tipo de usuário.  
