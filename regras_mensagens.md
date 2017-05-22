@@ -3,14 +3,17 @@
 ## 1. Regras de Negócio
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
-## 1.1 Regras do [CdUSO01](https://github.com/bigpans/req-documentacao/wiki/CdU001%E2%80%93EspecificacaoDoCasoDeUso#cdu001---pesquisar-locais-de-coleta)
+## 1.1 Regras do [CdUSO01 - Pesquisar locais de coleta](https://github.com/bigpans/req-documentacao/wiki/CdU001%E2%80%93EspecificacaoDoCasoDeUso#cdu001---pesquisar-locais-de-coleta)
 
 ### RNG001  
 Todos os campos do formulário de solicitação de coleta a domicílio deverão ser preenchidos. 
 ### RNG002  
 O campo de cep deverá ter espaço para cinco números antes do traço e, após o traço, espaço para mais três números. Não serão aceitos letras ou símbolos.   
 ### RNG003
-Para efetuar a busca, deverá ser informado um equipamento e um cep válido.  
+Para efetuar a busca, deverá ser informado um equipamento e um cep válido. 
+
+## 1.2 Regras do [CdUSO02 - Gerenciar Empresa](https://github.com/bigpans/req-documentacao/wiki/CdU002---Especifica%C3%A7%C3%A3o-Do-Caso-De-Uso-Gerenciar-Empresa#cdu002---gerenciar-empresa)
+ 
 ### RNG004
 Todos os campos do cadastro de empresa deverão ser preenchidos.    
 ### RNG005
