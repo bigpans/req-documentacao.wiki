@@ -72,7 +72,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
      Descrição: Solicitar ao usuário "Empresa" os dados do login 
  - **Nome da funcionalidade**: Logar como "Empresa"    
  - **Atores Envolvidos**: Empresas
- - **Tela**: ##    
+ - **Tela**: ##IV006 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_6.png     
       
 ### 1.2  Selecionar "Cadastrar empresa"
  - **Benefício**: Importante  
@@ -80,7 +80,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
      Descrição: Selecionar "Cadastrar empresa" 
  - **Nome da funcionalidade**: Selecionar "Cadastrar empresa" 
  - **Atores Envolvidos**: Empresas 
- - **Tela**: ##  
+ - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png  
 
 ### 1.2.1 Informar dados de empresa
  - **Benefício**: Importante  
@@ -145,7 +145,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Finalizar solicitação de coleta no endereço cadastrado pelo usuário.  
  - **Nome da funcionalidade**: Concluir solicitação de coleta 
  - **Atores Envolvidos**: Usuário
- - **Tela**: ##  
+ - **Tela**: ##IV012 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_12.png  
 
 ### 2.1.2.1.1.2  Cancelar Preenchimento de formulário
  - **Benefício**: Critico  
@@ -153,7 +153,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Cancelar formulário e retornar a tela de Coleta à domicílio ou traçar rota.  
  - **Nome da funcionalidade**: Cancelar Preenchimento de formulário 
  - **Atores Envolvidos**: Usuário
- - **Tela**: ##  
+ - **Tela**: ##IV013 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_13.png  
 
 ### 2.1.2.1.1.1.1  Voltar para o Inicio
  - **Benefício**: Importante
@@ -161,7 +161,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Retornar a tela de seleção de tipo de usuário.  
  - **Nome da funcionalidade**: Voltar para o início. 
  - **Atores Envolvidos**: Usuário
- - **Tela**: ##
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png
 
 ### 2.1.2.1  Traçar Rota do usuário ao ponto de coleta
  - **Benefício**: Critico  
@@ -169,7 +169,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Traçar rota à partir da localização do usuário ao ponto de coleta selecionado.  
  - **Nome da funcionalidade**: Traçar Rota 
  - **Atores Envolvidos**: Usuário
- - **Tela**: ##     
+ - **Tela**: ##IV014 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_14.png    
 
 ### 3.  Encerrar busca  
  - **Benefício**: Critico  
@@ -185,7 +185,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
        Descrição: Enviar e-mail de confirmação ao usuário.  
  - **Nome da funcionalidade**: Enviar e-mail de confirmação 
  - **Atores Envolvidos**: Usuário/Empresa
- - **Tela**: ##  
+ - **Tela**: ##IV011 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_11.png  
 
 
 
