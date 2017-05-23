@@ -48,11 +48,11 @@ A2.8. O caso de uso se encerra.
 
 ### A3. Gerenciar funcionários da empresa
 A3.1. Em A1.2 o ator seleciona à opção gerenciar funcionários da empresa.  
-A3.2. O sistema exibe uma tabela com todos os funcionários cadastrados da empresa.
-A3.3. O ator solicita incluir um novo funcionário na empresa.
-A3.4. O sistema apresenta um formulário para cadastro dos dados do novo funcionário.  
+A3.2. O sistema exibe uma tabela com todos os funcionários cadastrados da empresa.  
+A3.3. O ator solicita incluir um novo funcionário na empresa.  
+A3.4. O sistema apresenta um formulário para cadastro dos dados do novo funcionário.    
 A3.5. O ator preenche todos os campos do formulário.  
-A3.6. O ator solicita salvar os dados inseridos.
+A3.6. O ator solicita salvar os dados inseridos.  
 A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso".  
 A3.8. O caso de uso se encerra.  
 
