@@ -51,7 +51,7 @@ Apenas o gerente pode gerenciar os beneficios que uma empresa pode garantir aos 
 ### RNG011  
 Apenas o gerente pode gerenciar os pontos de coleta de uma empresa.  
 ### RNG012  
-Apenas o gerente pode gerenciar os pontos de coleta de uma empresa.  
+Apenas o gerente pode gerenciar descontos garantidos por uma empresa.  
   
 ***
 
