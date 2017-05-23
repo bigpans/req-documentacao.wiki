@@ -68,7 +68,7 @@ E1.4. O sistema retorna para P05.
 
 ### E2. Senha e confirmação de senha não conferem  
 E2.1. Em P05, o sistema verifica que a senha informada não confere com a confirmação de senha.  
-E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem." (./regras_mensagens#MSG0014).   
+E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem." [MSG0014](./regras_mensagens#msg0014) .   
 E2.3. O ator informa a senha novamente.  
 E2.4. O ator informa a confirmação de senha novamente.  
 E2.5. O sistema retorna para P05. 
