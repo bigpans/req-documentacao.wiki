@@ -77,4 +77,6 @@ Funcionário cadastrado com sucesso.
 Confirmar cadastro da empresa?  
 ### MSG0016:    
 Cadastro da empresa realizado com sucesso.  
+### MSG0017:    
+Local de coleta atualizado com sucesso.  
           
