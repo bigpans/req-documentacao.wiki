@@ -106,6 +106,14 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Atores Envolvidos**: Empresa
  - **Tela**: ##IV008 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_8.png
 
+### 1.2.2.1 Logar após validação
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Logar com a empresa anteriormente cadastrada após a confirmação do cadastro  
+ - **Nome da funcionalidade**: Logar empresa após validação
+ - **Atores Envolvidos**: Empresa
+ - **Tela**: ##IV009 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_9.png
+
 ### 2. Selecionar tipo de usuário "Usuário"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
