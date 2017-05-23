@@ -53,7 +53,7 @@ A3.3. O ator solicita incluir um novo funcionário na empresa.
 A3.4. O sistema apresenta um formulário para cadastro dos dados do novo funcionário.    
 A3.5. O ator preenche todos os campos do formulário.  
 A3.6. O ator solicita salvar os dados inseridos.  
-A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso.".  
+A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso." [MSG0014](./regras_mensagens#msg0014).   
 A3.8. O caso de uso se encerra.  
 
 ## Fluxos de Exceção:  
@@ -62,13 +62,13 @@ A3.8. O caso de uso se encerra.
 
 ### E1. CNPJ inválido  
 E1.1. Em P05, o sistema detecta que o CNPJ está invalido.  
-E1.2. O sistema exibe uma mensagem. MSG: “CNPJ inválido”.  
+E1.2. O sistema exibe uma mensagem. MSG: “CNPJ inválido”. [MSG0012](./regras_mensagens#msg0012).   
 E1.3. O ator cadastra o CNPJ novamente.  
 E1.4. O sistema retorna para P05.  
 
 ### E2. Senha e confirmação de senha não conferem  
 E2.1. Em P05, o sistema verifica que a senha informada não confere com a confirmação de senha.  
-E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem." [MSG0014](./regras_mensagens#msg0014) .   
+E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem." [MSG0013](./regras_mensagens#msg0013).   
 E2.3. O ator informa a senha novamente.  
 E2.4. O ator informa a confirmação de senha novamente.  
 E2.5. O sistema retorna para P05. 
