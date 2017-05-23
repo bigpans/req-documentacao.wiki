@@ -12,7 +12,7 @@ P03. O sistema apresenta um formulário para cadastro dos dados da empresa.
 P04. O ator preenche os dados da empresa no formulário.  
 P05. O ator solicita salvar os dados inseridos no formulário.  
 P06. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
-P07. O ator confirma o cadastro dos dados. 
+P07. O ator confirma o cadastro dos dados.  
 P08. O sistema exibe uma mensagem de cadastro efetuado com sucesso.  
 P09. O sistema exibe um botão para o ator se autenticar no sistema.  
 P10. O caso de uso se encerra.  
@@ -53,7 +53,7 @@ A3.3. O ator solicita incluir um novo funcionário na empresa.
 A3.4. O sistema apresenta um formulário para cadastro dos dados do novo funcionário.    
 A3.5. O ator preenche todos os campos do formulário.  
 A3.6. O ator solicita salvar os dados inseridos.  
-A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso".  
+A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso.".  
 A3.8. O caso de uso se encerra.  
 
 ## Fluxos de Exceção:  
