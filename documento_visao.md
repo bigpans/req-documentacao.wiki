@@ -61,7 +61,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 ### 1. Selecionar tipo de usuário "Empresa"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
-     Descrição: Selecionar a categoria de uso "Empresa"  
+        Descrição: Selecionar a categoria de uso "Empresa"  
  - **Nome da funcionalidade**: Selecionar tipo de usuário "Empresa"    
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
@@ -69,7 +69,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 ### 1.1 Logar como "Empresa"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
-     Descrição: Solicitar ao usuário "Empresa" os dados do login 
+        Descrição: Solicitar ao usuário "Empresa" os dados do login 
  - **Nome da funcionalidade**: Logar como "Empresa"    
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##IV006 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_6.png     
@@ -77,15 +77,31 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 ### 1.1.1 Gerenciar dados de empresa  
  - **Benefício**: Importante
  - **Funcionalidades**:  
-     Descrição: Usuário administrador da "Empresa" gerencia as funcionalidades do cadastro da empresa. 
+        Descrição: Usuário administrador da "Empresa" gerencia as funcionalidades do cadastro da empresa. 
  - **Nome da funcionalidade**: Gerenciador da "Empresa"    
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##IV005 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_5.png     
-            
+  
+###  1.1.1.1  Gerenciar Produtos por local
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+        Descrição: Selecionar um dos locais de coleta da empresa para gerenciar os produtos  
+ - **Nome da funcionalidade**: Gerenciar Produtos por local
+ - **Atores Envolvidos**: Empresa
+ - **Tela**: ##IV018 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_18.png
+
+ ###  1.1.1.1.1  Gerenciar Produtos do local selecionado
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Incluir, editar, e ou remover os produtos por local  
+ - **Nome da funcionalidade**: Gerenciar Produtos do local especifico
+ - **Atores Envolvidos**: Empresa
+ - **Tela**: ##IV019 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_19.png  
+        
 ### 1.2  Selecionar "Cadastrar empresa"
  - **Benefício**: Importante  
  - **Funcionalidades**:
-     Descrição: Selecionar "Cadastrar empresa" 
+        Descrição: Selecionar "Cadastrar empresa" 
  - **Nome da funcionalidade**: Selecionar "Cadastrar empresa" 
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png  
@@ -117,7 +133,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
 ### 2. Selecionar tipo de usuário "Usuário"  
  - **Benefício**: Importante
  - **Funcionalidades**:  
-     Descrição: Selecionar a categoria de uso "Usuário"  
+        Descrição: Selecionar a categoria de uso "Usuário"  
  - **Nome da funcionalidade**: Selecionar tipo de usuário "Usuário"    
  - **Atores Envolvidos**: Usuário
  - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png   
