@@ -72,5 +72,9 @@ CNPJ INVÁLIDO
 ### MSG0013:    
 Senha e confirmação de senha não conferem.
 ### MSG0014:    
-Funcionário cadastrado com sucesso.
+Funcionário cadastrado com sucesso.  
+### MSG0015:    
+Confirmar cadastro da empresa?  
+### MSG0016:    
+Cadastro da empresa realizado com sucesso.  
           
