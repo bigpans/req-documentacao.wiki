@@ -19,6 +19,10 @@ Para traçar uma rota,o usuário deverá habilitar sua localização e seleciona
 Para concluir uma solicitação de coleta,o usuário deverá confirmar o cadastro através do link que receberá via e-mail.  
 ### RNG007
 Caso o usuario nao possa localizar um ponto de coleta, sugerir ao mesmo que aumente o raio de busca.   
+### RNG008
+Durante a pesquisa de locais de coleta, caso o usuário se desconecte da internet, deverá aparecer uma mensagem de que é necessário estar conectado para concluir a pesquisa.
+### RNG009  
+Caso o usuário esteja com o javascript do navegador desabilitado, deverá aparecer uma mensagem de que é necessário habilitar o javascript para rodar o sistema.
 
 ## 1.2 Regras do [CdUSO02 - Gerenciar Empresa](https://github.com/bigpans/req-documentacao/wiki/CdU002---Especifica%C3%A7%C3%A3o-Do-Caso-De-Uso-Gerenciar-Empresa#cdu002---gerenciar-empresa)
  
