@@ -96,4 +96,6 @@ Local de coleta atualizado com sucesso.
 É necessário estar conectado na internet para realizar a pesquisa.   
 ### MSG0019:    
 O navegador deve estar com o javascript habilitado para utilização do sistema.  
+### MSG0019:    
+Há um campo vazio no formulário.  
           
