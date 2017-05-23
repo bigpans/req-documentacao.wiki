@@ -40,7 +40,7 @@ A2.3. O ator seleciona um do locais de coleta cadastrados.
 A2.4. O sistema exibe uma lista com todos os produtos permitidos.  
 A2.5. O ator seleciona com quais produtos o local de coleta selecionado irá trabalhar.  
 A2.6. O ator salva as modificações efetuadas para cada local de coleta.  
-A2.7. O sistema exibe uma mensagem de local de coleta atualizado com sucesso.  
+A2.7. O sistema exibe uma mensagem de local de coleta atualizado com sucesso. [MSG0017](./regras_mensagens#msg0017).    
 A2.8. O caso de uso se encerra.  
 
 <a name="a3"/>
