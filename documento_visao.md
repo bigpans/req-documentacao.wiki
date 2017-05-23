@@ -73,7 +73,15 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Nome da funcionalidade**: Logar como "Empresa"    
  - **Atores Envolvidos**: Empresas
  - **Tela**: ##IV006 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_6.png     
-      
+
+### 1.1.1 Gerenciar dados de empresa  
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+     Descrição: Usuário administrador da "Empresa" gerencia as funcionalidades do cadastro da empresa. 
+ - **Nome da funcionalidade**: Gerenciador da "Empresa"    
+ - **Atores Envolvidos**: Empresas
+ - **Tela**: ##IV005 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_5.png     
+            
 ### 1.2  Selecionar "Cadastrar empresa"
  - **Benefício**: Importante  
  - **Funcionalidades**:
@@ -89,6 +97,14 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
  - **Nome da funcionalidade**:  Cadastrar empresa  
  - **Atores Envolvidos**: Empresas 
  - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png  
+
+### 1.2.2 Enviar e-mail de confirmação
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+       Descrição: Enviar e-mail de confirmação a empresa.  
+ - **Nome da funcionalidade**: Enviar e-mail de confirmação 
+ - **Atores Envolvidos**: Empresa
+ - **Tela**: ##IV008 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_8.png
 
 ### 2. Selecionar tipo de usuário "Usuário"  
  - **Benefício**: Importante
