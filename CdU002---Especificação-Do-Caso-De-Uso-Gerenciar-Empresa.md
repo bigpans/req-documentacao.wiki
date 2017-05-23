@@ -11,9 +11,9 @@ P02. O ator solicita cadastrar uma nova empresa.
 P03. O sistema apresenta um formulário para cadastro dos dados da empresa.  
 P04. O ator preenche os dados da empresa no formulário.  
 P05. O ator solicita salvar os dados inseridos no formulário.  
-P06. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
+P06. O sistema apresenta uma mensagem solicitando confirmação do cadastro. [MSG0015](./regras_mensagens#msg0015).    
 P07. O ator confirma o cadastro dos dados.  
-P08. O sistema exibe uma mensagem de cadastro efetuado com sucesso.  
+P08. O sistema exibe uma mensagem de cadastro efetuado com sucesso. [MSG0016](./regras_mensagens#msg0016).    
 P09. O sistema exibe um botão para o ator se autenticar no sistema.  
 P10. O caso de uso se encerra.  
 
