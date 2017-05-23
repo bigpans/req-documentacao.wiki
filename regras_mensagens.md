@@ -10,7 +10,11 @@ Todos os campos do formulário de solicitação de coleta a domicílio deverão 
 ### RNG002  
 O campo de cep deverá ter espaço para cinco números antes do traço e, após o traço, espaço para mais três números. Não serão aceitos letras ou símbolos.   
 ### RNG003
-Para efetuar a busca, deverá ser informado um equipamento e um cep válido. 
+Para efetuar a busca, deverá ser informado um equipamento e um cep válido.  
+### RNG004
+Para traçar uma rota,o usuário deverá habilitar sua localização e selecionar um ponto de coleta.  
+### RNG005
+Para concluir uma solicitação de coleta,o usuário deverá confirmar o cadastro através do link que receberá via e-mail.  
 
 ## 1.2 Regras do [CdUSO02 - Gerenciar Empresa](https://github.com/bigpans/req-documentacao/wiki/CdU002---Especifica%C3%A7%C3%A3o-Do-Caso-De-Uso-Gerenciar-Empresa#cdu002---gerenciar-empresa)
  
