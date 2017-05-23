@@ -83,4 +83,8 @@ Confirmar cadastro da empresa?
 Cadastro da empresa realizado com sucesso.  
 ### MSG0017:    
 Local de coleta atualizado com sucesso.  
+### MSG0018:    
+É necessário estar conectado na internet para realizar a pesquisa.   
+### MSG0019:    
+O navegador deve estar com o javascript habilitado para utilização do sistema.  
           
