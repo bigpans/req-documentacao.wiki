@@ -1,22 +1,21 @@
 # CdU002 - Gerenciar Empresa
 
-**Resumo**: resumo do caso de uso.  
-**Tipo**: Concreto / Abstrato  
+**Resumo**: caso de uso referente ao gerenciamento do cadastro de uma empresa que mantem locais de coleta de lixos eletrônicos.  
+**Tipo**: Concreto 
 **Atores**:  
- - *Primário*: Gerente 
- - *Secundário*: Funcionário 
+ - *Primário*: Gerente da empresa.
 
 ## Fluxo Principal de Eventos:
-P1.O ator acessa a área da empresa.  
-P2. O ator solicita cadastrar uma nova empresa.  
-P3. O sistema apresenta um formulário para cadastro dos dados da empresa.  
-P4. O ator preenche os dados da empresa no formulário.  
-P5. O ator solicita salvar os dados inseridos no formulário.  
-P6. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
-P7. O ator confirma o cadastro dos dados.  
-P8. O sistema exibe uma mensagem de cadastro efetuado com sucesso.  
-P8. O sistema exibe um botão para o ator se autenticar no sistema.  
-P9. O caso de uso se encerra.  
+P01. O ator acessa a área da empresa.  
+P02. O ator solicita cadastrar uma nova empresa.  
+P03. O sistema apresenta um formulário para cadastro dos dados da empresa.  
+P04. O ator preenche os dados da empresa no formulário.  
+P05. O ator solicita salvar os dados inseridos no formulário.  
+P06. O sistema apresenta uma mensagem solicitando confirmação do cadastro.  
+P07. O ator confirma o cadastro dos dados. 
+P08. O sistema exibe uma mensagem de cadastro efetuado com sucesso.  
+P09. O sistema exibe um botão para o ator se autenticar no sistema.  
+P10. O caso de uso se encerra.  
 
 
 ## Fluxos Alternativos:  
@@ -24,16 +23,14 @@ P9. O caso de uso se encerra.
 <a name="a1"/>    
 
 ### A1 Alterar dados do cadastro da empresa  
-A1.1. Em P2, caso a empresa já esteja cadastrada no sistema, o ator deverá se autenticar no sistema.  
+A1.1. Em P02, caso a empresa já esteja cadastrada no sistema, o ator deverá se autenticar no sistema.  
 A1.2. O sistema retornará um painel para gerenciamento da empresa.  
 A1.3. O ator solicita editar dados da empresa.  
-A1.4. O sistema apresenta um formulário para edição dos dados da empresa, similar ao formulário de cadastro de empresa. 
- 
+A1.4. O sistema apresenta um formulário para edição dos dados da empresa, similar ao formulário de cadastro de empresa.   
 A1.5. O ator altera os dados da empresa no formulário e salva.  
 A1.6. O ator confirma a edição dos dados.  
 A1.7. O sistema exibe uma mensagem de edição efetuada com sucesso.  
 A1.8. O caso de uso se encerra.
-
 
 <a name="a2"/>
 
@@ -49,18 +46,29 @@ A2.8. O caso de uso se encerra.
 
 <a name="a3"/>
 
-### A3. A1 Encerrar Gerenciamento da Empresa.  
-A1.1. Entre P1 e P6, a qualquer momento, o ator solicita encerrar busca.  
-A1.2. O sistema solicita confirmação de cancelamento.  
-A1.3. O usuário confirma.  
-A1.4. O caso de uso encerra.  
+### A3. Gerenciar funcionários da empresa
+A3.1. Em A1.2 o ator seleciona à opção gerenciar funcionários da empresa.  
+A3.2. O sistema exibe uma tabela com todos os funcionários cadastrados da empresa.
+A3.3. O ator solicita incluir um novo funcionário na empresa.
+A3.4. O sistema apresenta um formulário para cadastro dos dados do novo funcionário.  
+A3.5. O ator preenche todos os campos do formulário.  
+A3.6. O ator solicita salvar os dados inseridos.
+A3.7. O sistema exibe uma mensagem. MSG: "Funcionário cadastrado com sucesso".  
+A3.8. O caso de uso se encerra.  
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
 ### E1. CNPJ inválido  
-E1.1. Em P7, o sistema detecta que o CNPJ está invalido.  
+E1.1. Em P05, o sistema detecta que o CNPJ está invalido.  
 E1.2. O sistema exibe uma mensagem. MSG: “CNPJ inválido”.  
 E1.3. O ator cadastra o CNPJ novamente.  
-E1.4. O sistema retorna para P5.
+E1.4. O sistema retorna para P05.
+
+### E2. Senha e confirmação de senha não conferem  
+E2.1. Em P05, o sistema verifica que a senha informada não confere com a confirmação de senha.  
+E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem.".  
+E2.3. O ator informa a senha novamente.  
+E2.4. O ator informa a confirmação de senha novamente.  
+E2.5. O sistema retorna para P05.
