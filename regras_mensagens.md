@@ -35,15 +35,24 @@ Os relatórios serão disponibilizados em formato pdf.
 ### RNG004  
 Os relatórios poderão ter, no máximo, 10 MB.  
 ### RNG005
-O cadastro poderá ser atualizado quando houver alguma modificação nos dados da empresa.  
+Apenas o gerente poderá editar os dados da empresa.  
 ### RNG006
 Apenas o gerente pode gerenciar os funcionários da empresa.    
 ### RNG007
 A empresa deverá aceitar os termos e condições propostos para concluir seu cadastramento.  
 ### RNG008
 A empresa deverá cadastrar, no mínimo, um tipo de lixo eletrônico presente em uma lista predefinida.   
-### RNG009
-
+### RNG009  
+A empresa deverá aguardar um dia útil para que seus dados sejam conferidos e ela possa prosseguir cadastrando pontos de coleta e materais que ira coletar.
+### RNG009  
+Ao cadastrar um ponto de coleta, a empresa deve obrigatóriamente atribuir no mínimo um tipo de material a ser coletado neste local.  
+### RNG010  
+Apenas o gerente pode gerenciar os beneficios que uma empresa pode garantir aos clientes.  
+### RNG011  
+Apenas o gerente pode gerenciar os pontos de coleta de uma empresa.  
+### RNG012  
+Apenas o gerente pode gerenciar os pontos de coleta de uma empresa.  
+  
 ***
 
 ## 2. Mensagens do Sistema  
