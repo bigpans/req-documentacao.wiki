@@ -42,29 +42,29 @@ A empresa deverá cadastrar, no mínimo, um tipo de lixo eletrônico presente em
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 ### MSG001:  
-PONTO DE COLETA ENCONTRADO! Clique no Pin para ver mais informações sobre a empresa (**Sem conexão com o servidor**]  
+PONTO DE COLETA ENCONTRADO! Clique no Pin para ver mais informações sobre a empresa   
 ### MSG002:  
-OBRIGADO PELA SUA SOLICITAÇÃO! Foi enviado um e-mail para confirmar o seu cadastro e a sua solicitação. Lembre-se de verificar no spam caso o e-mail não esteja na caixa de entrada. (**Atualize sua aplicação**]
+OBRIGADO PELA SUA SOLICITAÇÃO! Foi enviado um e-mail para confirmar o seu cadastro e a sua solicitação. Lembre-se de verificar no spam caso o e-mail não esteja na caixa de entrada. 
 ### MSG003:  
-SOLICITAÇÃO CONFIRMADA! Seu cadastro foi confirmado e a sua solicitação de coleta também, agora basta aguardar no horário marcado! Abaixo estão os dados da sua solicitação, que também foram enviados para o seu e-mail: “Dados da solicitação” (**Endereço não localizado**]
+SOLICITAÇÃO CONFIRMADA! Seu cadastro foi confirmado e a sua solicitação de coleta também, agora basta aguardar no horário marcado! Abaixo estão os dados da sua solicitação, que também foram enviados para o seu e-mail: “Dados da solicitação” 
 ### MSG004:  
-COLETA CANCELADA! Seu pedido de coleta foi cancelado com sucesso, abaixo os dados: “Dados da solicitação” (**Ative sua localização**]   
+COLETA CANCELADA! Seu pedido de coleta foi cancelado com sucesso, abaixo os dados: “Dados da solicitação” 
 ### MSG005:  
 CEP INVÁLIDO
 ### MSG006:  
-NÃO FORAM ENCONTRADOS PONTOS DE COLETA! Tente aumentar o raio de busca! (**Atualize sua aplicação**]
+NÃO FORAM ENCONTRADOS PONTOS DE COLETA! Tente aumentar o raio de busca! 
 ### MSG007:  
-Deseja cancelar a busca? (**Atualize sua aplicação**]
+Deseja cancelar a busca? 
 ### MSG008:  
-Estamos muito contentes em saber que você está interessado a tornar o planeta mais limpo! Enviamos um email de confirmação para você para validar o seu cadastro. Lembre-se de verificar se o email não caiu na caixa de spam. Após a validação deste cadastro iremos efetuar uma verificação de dados de sua empresa, este processo deve demorar no máximo 1 dia útil. Após esta verificação você já poderá começar a usufruir de nosso sistema. (**Atualize sua aplicação**]
+Estamos muito contentes em saber que você está interessado a tornar o planeta mais limpo! Enviamos um email de confirmação para você para validar o seu cadastro. Lembre-se de verificar se o email não caiu na caixa de spam. Após a validação deste cadastro iremos efetuar uma verificação de dados de sua empresa, este processo deve demorar no máximo 1 dia útil. Após esta verificação você já poderá começar a usufruir de nosso sistema. 
 ### MSG009:  
-VALIDAÇÃO CONCLUÍDA! Parabéns! Você já pode começar a usar o nosso sistema, basta entrar com os dados preenchidos no cadastro. Uma cópia destes dados foi enviada para o seu e-mail. (**Atualize sua aplicação**]
+VALIDAÇÃO CONCLUÍDA! Parabéns! Você já pode começar a usar o nosso sistema, basta entrar com os dados preenchidos no cadastro. Uma cópia destes dados foi enviada para o seu e-mail. 
 ### MSG0010:  
-Alteração realizada com sucesso! (**Atualize sua aplicação**]
+Alteração realizada com sucesso! 
 ### MSG0011:  
-Deseja encerrar a operação? (**Atualize sua aplicação**]
+Deseja encerrar a operação?
 ### MSG0012:    
-CNPJ INVÁLIDO (**Atualize sua aplicação**]
+CNPJ INVÁLIDO 
 ### MSG0013:    
 Senha e confirmação de senha não conferem.
 ### MSG0014:    
