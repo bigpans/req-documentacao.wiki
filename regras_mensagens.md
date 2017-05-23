@@ -61,4 +61,6 @@ Alteração realizada com sucesso! (**Atualize sua aplicação**]
 Deseja encerrar a operação? (**Atualize sua aplicação**]
 ### MSG0012:    
 CNPJ INVÁLIDO (**Atualize sua aplicação**]
-     
+### MSG0013:    
+Senha e confirmação de senha não conferem.
+          
