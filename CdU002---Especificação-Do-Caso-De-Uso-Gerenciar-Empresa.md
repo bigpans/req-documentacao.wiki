@@ -2,8 +2,7 @@
 
 **Resumo**: caso de uso referente ao gerenciamento do cadastro de uma empresa que mantem locais de coleta de lixos eletrônicos.  
 **Tipo**: Concreto  
-**Atores**:  
- - *Primário*: Gerente da empresa.
+**Atores**: - *Primário*: Gerente da empresa.
 
 ## Fluxo Principal de Eventos:
 P01. O ator acessa a área da empresa.  
