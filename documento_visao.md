@@ -104,7 +104,7 @@ Os concorrentes são sites que oferecem serviços de localização de pontos de 
         Descrição: Selecionar "Cadastrar empresa" 
  - **Nome da funcionalidade**: Selecionar "Cadastrar empresa" 
  - **Atores Envolvidos**: Empresas 
- - **Tela**: ##IV007 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_7.png  
+ - **Tela**: ##IV001 https://github.com/bigpans/req-documentacao/blob/master/arquivos/prototipos/Screenshot_1.png  
 
 ### 1.2.1 Informar dados de empresa
  - **Benefício**: Importante  
