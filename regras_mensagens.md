@@ -63,4 +63,6 @@ Deseja encerrar a operação? (**Atualize sua aplicação**]
 CNPJ INVÁLIDO (**Atualize sua aplicação**]
 ### MSG0013:    
 Senha e confirmação de senha não conferem.
+### MSG0014:    
+Funcionário cadastrado com sucesso
           
