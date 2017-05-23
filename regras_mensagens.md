@@ -8,33 +8,37 @@
 ### RNG001  
 Todos os campos do formulário de solicitação de coleta a domicílio deverão ser preenchidos. 
 ### RNG002  
-O campo de cep deverá ter espaço para cinco números antes do traço e, após o traço, espaço para mais três números. Não serão aceitos letras ou símbolos.   
-### RNG003
-Para efetuar a busca, deverá ser informado um equipamento e um cep válido.  
+O campo de cep deverá ter espaço para cinco números antes do traço e, após o traço, espaço para mais três números.  
+### RNG003  
+ Não serão aceitos letras ou símbolos no campo de CEP.  
 ### RNG004
-Para traçar uma rota,o usuário deverá habilitar sua localização e selecionar um ponto de coleta.  
+Para efetuar a busca, deverá ser informado um equipamento e um cep válido.  
 ### RNG005
+Para traçar uma rota,o usuário deverá habilitar sua localização e selecionar um ponto de coleta.  
+### RNG006
 Para concluir uma solicitação de coleta,o usuário deverá confirmar o cadastro através do link que receberá via e-mail.  
+### RNG007
+Caso o usuario nao possa localizar um ponto de coleta, sugerir ao mesmo que aumente o raio de busca.   
 
 ## 1.2 Regras do [CdUSO02 - Gerenciar Empresa](https://github.com/bigpans/req-documentacao/wiki/CdU002---Especifica%C3%A7%C3%A3o-Do-Caso-De-Uso-Gerenciar-Empresa#cdu002---gerenciar-empresa)
  
-### RNG004
+### RNG001
 Todos os campos do cadastro de empresa deverão ser preenchidos.    
-### RNG005
+### RNG002
 Para gerenciar os dados do cadastro da empresa, o gerente deverá efetuar o login, informando seu e-mail e senha cadastrados.    
-### RNG006
+### RNG003
 Os relatórios serão disponibilizados em formato pdf.  
-### RNG007  
+### RNG004  
 Os relatórios poderão ter, no máximo, 10 MB.  
-### RNG008
+### RNG005
 O cadastro poderá ser atualizado quando houver alguma modificação nos dados da empresa.  
-### RNG009
-Apenas o gerente pode gerenciar os dados da empresa.  
-### RNG010
+### RNG006
+Apenas o gerente pode gerenciar os funcionários da empresa.    
+### RNG007
 A empresa deverá aceitar os termos e condições propostos para concluir seu cadastramento.  
-### RNG010
+### RNG008
 A empresa deverá cadastrar, no mínimo, um tipo de lixo eletrônico presente em uma lista predefinida.   
-### RNG011
+### RNG009
 
 ***
 
