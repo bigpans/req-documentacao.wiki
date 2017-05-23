@@ -1,7 +1,7 @@
 # CdU002 - Gerenciar Empresa
 
 **Resumo**: caso de uso referente ao gerenciamento do cadastro de uma empresa que mantem locais de coleta de lixos eletrônicos.  
-**Tipo**: Concreto 
+**Tipo**: Concreto  
 **Atores**:  
  - *Primário*: Gerente da empresa.
 
@@ -64,11 +64,11 @@ A3.8. O caso de uso se encerra.
 E1.1. Em P05, o sistema detecta que o CNPJ está invalido.  
 E1.2. O sistema exibe uma mensagem. MSG: “CNPJ inválido”.  
 E1.3. O ator cadastra o CNPJ novamente.  
-E1.4. O sistema retorna para P05.
+E1.4. O sistema retorna para P05.  
 
 ### E2. Senha e confirmação de senha não conferem  
 E2.1. Em P05, o sistema verifica que a senha informada não confere com a confirmação de senha.  
-E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem.".  
+E2.2. O sistema exibe uma mensagem. MSG: "Senha e confirmação de senha não conferem.".   
 E2.3. O ator informa a senha novamente.  
 E2.4. O ator informa a confirmação de senha novamente.  
-E2.5. O sistema retorna para P05.
+E2.5. O sistema retorna para P05. 
